@@ -1,0 +1,4750 @@
+--- page 1 ---
+1 
+ 
+ 
+CHAPTER 1: Preface & Outcome-Based Project 
+Evaluation Framework 
+1.1 Vision & Mission of the Institute 
+Each department aligns its projects with their respective Vision, Mission, Program 
+Educational Outcomes (PEOs), Program Outcomes (POs), Program Specific Outcomes 
+(PSOs), and Course Outcomes (COs). 
+Vision  
+“To be an institute of academic excellence in digit al arena with global outreach delivering 
+socially responsible professionals to become a university and an entrepreneurial hub.” 
+Mission: 
+1. To impart quality education and hone students' skills and competencies making them 
+future ready. 
+2. To foster an ecosystem for research, product development, innovation, incubation, 
+and entrepreneurship. 
+3. To instill values and ethics to produce socially responsible technocrats addressing 
+global problems. 
+4. To develop an environment for sharing and exchange of resources globally for 
+lifelong learning.
+ 
+1. 2 PEOs, POs, PSOs, and COs for Projects 
+Department are asked to write PEOs and PSOs of their department for mapping 
+Program Outcomes (POs): 
+PO1: Engineering Knowledge:  Apply knowledge of mathematics, natural science, 
+computing, engineering fundamentals and an engineering specialization as specified in WK1 
+to WK4 respectively to develop to the solution of complex engineering problems. 
+PO2: Problem Analysis: Identify, formulate, review research literature and analyze complex 
+engineering problems reaching substantiated conclusions with consideration for sustainable 
+development. (WK1 to WK4) 
+PO3: Design/Development of Solutions: Design creative solutions for co mplex engineering 
+problems and design/develop systems/components/processes to meet identified needs with 
+consideration for the public health and safety, whole-life cost, net zero carbon, culture, society 
+and environment as required. (WK5) 
+--- page 2 ---
+2 
+ 
+PO4: Conduct Inve stigations of Complex Problems: Conduct investigations of complex 
+engineering problems using research -based knowledge including design of experiments, 
+modelling, analysis & interpretation of data to provide valid conclusions. (WK8). 
+PO5: Engineering Tool Usage: Create, select and apply appropriate techniques, resources and 
+modern engineering & IT tools, including prediction and modelling recognizing their 
+limitations to solve complex engineering problems. (WK2 and WK6) 
+PO6: The Engineer and The World:  Analyze and evaluate societal and environmental 
+aspects while solving complex engineering problems for its impact on sustainability with 
+reference to economy, health, safety, legal framework, culture and environment. (WK1, WK5, 
+and WK7). 
+PO7: Ethics: Apply ethi cal principles and commit to professional ethics, human values, 
+diversity and inclusion; adhere to national & international laws. (WK9) 
+PO8: Individual and Collaborative Team work:  Function effectively as an individual, and 
+as a member or leader in diverse/multi-disciplinary teams. 
+PO9: Communication:  Communicate effectively and inclusively within the engineering 
+community and society at large, such as being able to comprehend and write effective reports 
+and design documentation, make effective presentation s considering cultural, language, and 
+learning differences 
+PO10: Project Management and Finance : Apply knowledge and understanding of 
+engineering management principles and economic decision -making and apply these to one’s 
+own work, as a member and leader in a team, and to manage projects and in multidisciplinary 
+environments. 
+PO11: Life-Long Learning: Recognize the need for, and have the preparation and ability for 
+i) independent and life-long learning ii) adaptability to new and emerging technologies and iii) 
+critical thinking in the broadest context of technological change. (WK8) 
+Mini Project 
+Course Outcomes: 
+At the end of the Minor Project, students will be able to: 
+CO1: Apply foundational engineering knowledge to identify and analyze a simple, well -
+defined problem. (K3) 
+CO2: Develop and implement basic solutions using standard engineering tools. (K3) 
+CO3: Communicate project findings effectively through reports and presentations. (K2) 
+ 
+ 
+ 
+--- page 3 ---
+3 
+ 
+Minor Project 
+Course Outcomes: 
+At the end of the Major Project, students will be able to: 
+CO1: Analyze and formulate moderately complex engineering problems using research and 
+literature review. (K4) 
+CO2: Design and develop effective solutions considering safety, cost, and environmental 
+impact. (K6) 
+CO3: Demonstrate teamwork, ethical responsibility, and professional conduct. (K3) 
+CO4: Communicate project outcomes and manage project tasks efficiently. (K4) 
+ 
+Major Project 
+Course Outcomes: 
+At the end of the Major Project, students will be able to: 
+CO1: Analyze, formulate, and solve complex engineering problems using research -based 
+knowledge. (K4) 
+CO2: Develop innovative and sustainable solutions using modern e ngineering tools and 
+techniques. (K6) 
+CO3: Demonstrate ethical, societal, and professional responsibility while working in 
+multidisciplinary teams. (K3) 
+CO4: Communicate technical information effectively and manage project activities, including 
+financial aspects. (K4) 
+CO5: Exhibit readiness for lifelong learning and adaptability to emerging technologies. (K5) 
+ 
+Mini Project – PO Mapping Matrix 
+CO \ PO PO1 PO2 PO3 PO4 PO5 PO6 PO7 PO8 PO9 PO10 PO11 
+CO1 3 2 1 - 1 - - - - - 1 
+CO2 2 1 2 - 3 - - 1 - - - 
+CO3 - - - - - - - 1 3 2 - 
+--- page 4 ---
+4 
+ 
+ 
+Minor Project – PO Mapping Matrix 
+CO \ PO PO1 PO2 PO3 PO4 PO5 PO6 PO7 PO8 PO9 PO10 PO11 
+CO1  3 3 2 2 2 1 1 1 1 1 1 
+CO2 2 2 3 2 2 2 2 1 1 1 1 
+CO3 1 1 1 - 1 1 3 3 2 2 1 
+CO4 1 1 1 - 1 - - 2 3 3 2 
+ 
+Major Project – PO Mapping Matrix 
+CO \ PO PO1 PO2 PO3 PO4 PO5 PO6 PO7 PO8 PO9 PO10 PO11 
+CO1 3 3 2 3 2 1 1 1 1 1 2 
+CO2 2 2 3 2 3 2 2 1 1 2 2 
+CO3 1 1 1 1 1 2 3 3 2 2 1 
+CO4 1 1 1 1 1 1 1 2 3 3 2 
+CO5 1 1 1 2 2 1 1 1 1 1 3 
+ 
+Format 2: CO-PSO Mapping Matrix (To be filled by at Department level) 
+CO \ PSO PSO1 PSO2 PSO3 
+CO1    
+CO2    
+CO3    
+CO4    
+CO5    
+1.3 Introduction to Project Guidelines 
+This document establishes standardized guidelines and structured processes for Mini Projects 
+(offered in the 4th and 6th Semesters), Minor Projects (7th Semester), and Major Projects (8th 
+Semester) across multiple departments. It ensures uniformity, clarity, and quality in project 
+execution, supervision, and evaluation, aligning student projects with industry standards and 
+research trends. 
+Objectives: 
+ Define clear project selection criteria and execution guidelines. 
+--- page 5 ---
+5 
+ 
+ Provide a structured roadmap for project progress and assessment. 
+ Ensure fair evaluation and monitoring throughout the project lifecycle. 
+ Encourage interdisciplinary collaboration and innovation. 
+ Strengthen industry-academia integration. 
+ 
+1.4 Importance of Standardized Guidelines 
+A well-defined project framework enhances quality, consistency, and fairness across all 
+departments. 
+Key Benefits: 
+Quality & Consistency:  Adherence to ac ademic and industry standards with uniform 
+documentation and evaluation criteria.  
+Streamlined Execution:  Clearly defined roles & responsibilities, structured timelines for 
+submissions, and evaluations.  
+Transparent Assessment & Evaluation:  Predefined rubr ics for technical depth, research 
+contributions, and presentation skills.  
+Stronger Academia -Industry Connection:  Integration of industry -based projects and 
+collaboration with corporate guides and research labs.  
+Research & Innovation:  Encouragement of pat ents, publications, and participation in 
+hackathons, project exhibitions, and competitions. 
+1.5 Departments Covered 
+The Project Guidelines apply to all departments engaged in project-based learning, including: 
+ Engineering & Technology: CSE, IT, CSE-AIML, CSBS, ECE, ME, CSE-DS, CSE-
+IoT, BioTech, CSE -AI, ECE, CS, CYS, VLSI, Working Professionals, BCA, BBA, 
+CSE-R, Computation and Mathematics 
+ Emerging Technologies & Research: Cloud Computing, Blockchain, Cybersecurity, 
+Computational Intelligence, Machine Learning, Artificial Intelligence, Data Science 
+ 
+1.6 Key Phases of Student Projects 
+ Phase 1: Project Selection & Approval 
+ Faculty members propose project titles with expected outcomes (patents, research 
+papers, prototypes) before the start of the semester. 
+ Students select projects or propose their own project for review. 
+--- page 6 ---
+6 
+ 
+ Final project approval and supervisor allocation occur in the first week of the 
+semester. 
+Phase 2: Execution & Progress Monitoring 
+ Three Review Stages: 
+ First Review (Week 4): Literature review, problem definition, expected 
+outcomes. 
+ Second Review (Week 8): Implementation progress, methodology analysis. 
+ Third Review (Week 14): Final results, structured report, and presentation. 
+Phase 3: Final Evaluation & Submission 
+ Final project exhibition in the 6th semester. 
+ Codeathon/Ideathon showcasing for selected projects. 
+ Submission of a comprehensive report to the Office of Director Academics. 
+ 
+Outcome-Based Project Evaluation & Framework 
+1.7 Purpose & Significance 
+The Final Year Project represents the culmination of the academic journey, enabling students 
+to apply their knowledge to solve real -world problems. It enhances technical, analytical, and 
+problem-solving skills while preparing students for higher studies, research, and industry roles. 
+Projects play a pivotal role in career advancement, strengthening students' professional profiles 
+and increasing their selection prospects in interviews and placements. 
+1.8 Standardized Guidelines for Project Allocation & Evaluation 
+To ensure uniformity across departments, the Office of Director Academics has established a 
+structured framework focusing on: 
+ Project Composition & Structure 
+ Quality & Innovation 
+ Outcome-Based Evaluation 
+These guidelines are applicable to students and faculty across engineering departments. 
+1.9 Project Allocation & Submission Timeline 
+ Project Allocation: Allocation should be completed as per the defined deadline to 
+allow ample execution time. 
+ Submission Deadline: A finalized project list must be submitted to the Office of 
+Director Academics by the last week of the 3rd/ 5th / 6th semester. 
+ 
+--- page 7 ---
+7 
+ 
+1.11 Interdisciplinary & Industry-Integrated Projects 
+ Interdisciplinary Focus: 20-25% of projects should involve multiple departments. 
+ Industry Collaboration: Encourage projects from industry consultancy and small-
+scale applications. 
+ Team Composition: Cross-department student teams to promote domain expertise. 
+ Industry/Alumni Co-Supervision: At least 50% of projects should have an external 
+industry or alumni co-supervisor. 
+1.12 Project Review & Exhibition 
+ 6th Semester Exhibition: All projects must be presented at an institutional event. 
+ Codeathon/Ideathon Participation: Selected projects will be showcased to industry 
+professionals. 
+1.13 Compliance & Reporting 
+ Progress Monitoring: Regular review and documentation of project progress. 
+ Annual Reporting: Each department must submit a detailed project progress report 
+to the Office of Director Academics by the second week of June annually. 
+This structured, outcome-driven approach ensures maximum learning, industry readiness, and 
+professional exposure for students. 
+  
+--- page 8 ---
+8 
+ 
+Chapter 2: Project Guidelines & Review 
+Process 
+This chapter provides a structured approach to project execution, differentiating between Mini, 
+Minor, and Major projects, outlining the workflow across semesters, and establishing the 
+expected learning outcomes for students. Additionally, it details the project review and 
+monitoring process to ensure quality, consistency, and progress tracking. 
+ 
+2.1 Difference Between Mini, Minor, and Major Project 
+Projects bridge the gap between theoretical knowledge and practical application. They are 
+categorized based on their scope, complexity, and duration into Mini, Minor, and Major 
+projects. 
+2.1.1 Mini Project 
+A mini project is a short-term, limited-scope project undertaken in the 4th and 6th semesters. 
+It focuses on foundational concepts, basic research, and small-scale implementation. 
+Characteristics: 
+ Typically carried out in the 4th and 6th semesters. 
+ Narrower scope, focusing on basic problem-solving. 
+ Requires minimal research and development effort. 
+ Limited resources (software tools, hardware, etc.). 
+ Helps in skill-building and familiarization with project methodologies. 
+ Usually involves small teams (2-4 members). 
+Examples: 
+ Developing a Simple Web Application. 
+ Building a Basic IoT Device Prototype. 
+ Implementing a Data Visualization Dashboard. 
+ Small-Scale AI/ML Model for Predicting House Prices. 
+2.1.2 Minor Project 
+A Minor project is a full-scale research or development project, generally undertaken in the 
+7th semester, emphasizing innovation, real-world application, and advanced problem-solving. 
+It can be extended into the 8th semester as per scope. 
+Characteristics: 
+ Undertaken in the final year (7th semester). 
+ Requires in-depth research, innovation, and implementation. 
+--- page 9 ---
+9 
+ 
+ Involves complex problem-solving with real-world applications. 
+ Requires interdisciplinary knowledge. 
+ Utilizes advanced tools, technologies, and methodologies. 
+ Encourages collaboration with industry experts, faculty, or research labs. 
+Examples: 
+Artificial Intelligence & Cybersecurity 
+ AI-Driven Virtual Health Assistant for Personalized Diagnostics and Consultation 
+ Autonomous AI-Powered Cybersecurity Framework for Real -Time Threat Detection 
+and Response 
+ AI-Based Predictive Maintenance System for Industrial Equipment 
+Blockchain & IoT 
+ Decentralized and Blockchain-Enabled Electoral System for Tamper-Proof Voting 
+ Blockchain-Based Secure and Transparent Supply Chain Management System 
+ IoT-Integrated Smart City Infrastructure for Intelligent T raffic and Energy 
+Management 
+Electronics & Communication 
+ 5G-Enabled Smart Surveillance System with Edge AI Processing 
+ Satellite-Based Remote Sensing for Environmental Monitoring and Disaster 
+Management 
+ Next-Generation Wireless Sensor Networks for Precision Agriculture 
+Mechanical & Robotics 
+ AI-Assisted Autonomous Drones for Industrial Inspection and Disaster Response 
+ Robotic Exoskeleton for Assisted Mobility and Rehabilitation 
+ Self-Healing Materials and 3D Printing for Aerospace Applications 
+Biotechnology & Healthcare 
+ AI-Driven Precision Medicine Model for Drug Discovery and Disease Prediction 
+ Biosensor-Enabled Early Disease Detection System 
+ Smart Prosthetics with Neural Interface for Enhanced Mobility 
+2.1.3 Major Project 
+A Major Project is a full-scale research or development project undertaken in the 8th 
+semester, focusing on advanced innovation, real-world applications, and interdisciplinary 
+problem-solving. 
+Characteristics: 
+ Conducted in the 8th semester as a capstone project. 
+--- page 10 ---
+10 
+ 
+ Involves deep research, innovation, and technical implementation. 
+ Addresses real-world challenges with interdisciplinary approaches. 
+ Utilizes advanced tools, emerging technologies, and industry standards. 
+ Encourages collaboration with industry, research labs, and academia. 
+ Can lead to patents, publications, or startup incubation. 
+Examples: 
+Artificial Intelligence & Cybersecurity 
+ AI-Driven Autonomous Cyber Defense System:  A self -learning AI framework 
+capable of detecting and neutralizing cyber threats in real time. 
+ Multi-Modal AI for Disease Diagnosis: A deep-learning model integrating MRI, CT 
+scans, and genetic data for early disease detection. 
+ Explainable AI for Financial Fraud Detection:  An interpretable AI system for 
+detecting financial anomalies and preventing banking fraud. 
+ 
+Blockchain & IoT 
+ Blockchain-Based E -Governance System:  A decentralized platform ensuring 
+transparency and security in government operations. 
+ IoT-Enabled Smart Grid for Energy Optimization:  A predictive analytics -based 
+energy distribution system for optimizing power consumption. 
+ Decentralized Identity Management Using Blockchain:  A tamper -proof digital 
+identity system to prevent identity theft and fraud. 
+Electronics & Communication 
+ AI-Powered Cognitive Radio Networks for 6G: An intelligent spectrum management 
+system for next-generation wireless communication. 
+ Smart Antenna Systems for Real -Time Disaster Communication:  A satellite -
+integrated antenna network for seamless emergency response. 
+ Quantum Cryptography for Secure Communication: Implementation of a quantum 
+key distribution system for ultra-secure data transmission. 
+Mechanical & Robotics 
+ Autonomous Drone Swarm for Search and Rescue Operations:  AI-coordinated 
+drones for real-time disaster response and emergency relief. 
+ Smart Material-Based Self-Repairing Aerospace Structures: A composite material 
+system capable of autonomous damage detection and repair. 
+ AI-Powered Robotics for Advanced Manufacturing:  A deep -learning-enabled 
+robotic arm for precision machining in industrial applications. 
+ 
+ 
+--- page 11 ---
+11 
+ 
+Biotechnology & Healthcare 
+ AI-Driven Digital Twin for Personalized Healthcare:  A real -time physiological 
+simulation for predictive treatment planning. 
+ Biosensor-Integrated Smart Wearable for Continuous Health Monitoring: A real-
+time health tracking device using bioinformatics and AI. 
+ Synthetic Biology for Sustainable Bioplastics Production:  Genetically engineered 
+microbes for biodegradable plastic manufacturing. 
+2.2 Project Review & Monitoring Process 
+Ensuring project success requires structured review and monitoring. Regular evaluations, 
+documentation, and status reporting help track progress and address challenges proactively. 
+2.2.1 Review Committee Meetings 
+A Project Coordination & Evaluation Committee (PCEC) oversees project progress and 
+ensures compliance with evaluation standards. 
+Composition: 
+Project Coordination & Evaluation Committee (PCEC) – Oversees the process. 
+1. Project Supervisors (Faculty Guides) – Provide domain-specific guidance. 
+2. Industry Experts (if applicable) – Offer industry insights. 
+3. Interdisciplinary faculty – These faculty members provide cross-domain insights, 
+ensuring the project benefits from a multidisciplinary approach. 
+4. Department Head/Deputy Head – Ensures alignment with academic objectives. 
+5. Senior Faculty Member nominated by HoD  – Provides additional academic 
+oversight. 
+Possible Faculty Involvement Based on Domains: 
+ AI & Data Science Projects  – Faculty from Computer Science, Data Science, and 
+Mathematics 
+ IoT & Smart Systems Projects – Faculty from Electronics and Computer Science 
+ Mechanical & Robotics Projects – Faculty from Mechanical and AI/ML 
+ Blockchain & Cybersecurity Projects  – Faculty from Computer Science, 
+Information Security, and Finance 
+ Biotech & Healthcare Projects  – Faculty from Biotechnology, Biomedical 
+Engineering, and AI for Healthcare 
+ Sustainable & Smart Infrastructure Projects – Faculty from IoT and Others 
+ 
+ 
+ 
+--- page 12 ---
+12 
+ 
+Meeting Schedule & Purpose: 
+Meeting Stage Timeline Key Objectives 
+Project Proposal Review Beginning of Semester 
+(Second Week) 
+Approval of topics, feasibility check 
+Mid-Term Review Midway through the project Progress check, issue resolution, Guide 
+feedback 
+Pre-Final Review 1-2 Weeks Before Final 
+Submission 
+Ensure completeness, final refinements 
+Final Presentation & 
+Evaluation 
+End of Semester Grading based on execution, innovation, 
+and presentation 
+📌 Additional review meetings may be scheduled based on project complexity and Guide 
+recommendations. 
+2.2.2 Project Status Reporting 
+Regular progress reporting ensures transparency and consistency. 
+Weekly Progress Updates 
+Students must submit a brief progress report covering: 
+ Completed tasks. 
+ Challenges faced. 
+ Tasks for the next week. 
+ Required faculty/Guide support. 
+📌 Submission Format: MS Form, Email, or Departmental Portal. 
+Monthly Review Reports 
+A detailed monthly status report should include: 
+ Technical Progress: Modules completed, deviations from plan, roadblocks. 
+ Documentation Progress: Report writing updates, literature survey progress. 
+ Resource Utilization: Tools, datasets, and software used. 
+ Risk & Mitigation Strategies: Problems encountered and solutions implemented. 
+📌 Evaluation: Monthly reports must be reviewed by the Project Supervisor and submitted to 
+the Project Coordinator. 
+2.2.3 Student Logs & Documentation Requirements 
+To ensure proper tracking and accountability, students must maintain logs and documentation 
+throughout the project lifecycle. 
+--- page 13 ---
+13 
+ 
+Student Project Logs 
+Each student must maintain a Project Logbook, including: 
+ Date-wise activity tracking. 
+ Task allocation & progress status. 
+ Discussions & Guide feedback. 
+ Challenges encountered & solutions implemented. 
+Documentation Requirements 
+Document Type Description Submission 
+Timeline 
+Project Synopsis Initial proposal with objectives, methodology, and 
+expected outcomes. 
+Start of the 
+project 
+Literature Survey 
+Report 
+Summary of related research work and references. Initial phase 
+System Design 
+Document 
+Architecture, technology stack, UML diagrams. Mid-project 
+Technical Report Detailed explanation of implementation, code, and 
+testing. 
+Final phase 
+Final Project Report Complete documentation with results, conclusions, 
+and future scope. 
+End of project 
+ 
+2.3 Expected Learning Outcomes 
+Upon successful completion of Mini, Minor, and Major projects, students should be able to: 
+Real-World Problem Solving: Addressed through COs on problem identification, analysis, 
+and solution design (Mini, Minor, Major). 
+Technical & Research Skills: Embedded in COs on applying tools, conducting research, and 
+developing solutions. 
+Teamwork & Collaboration: Explicit in Minor and Major project COs on teamwork and 
+professional conduct. 
+Project Management & Documentation: Covered in COs on communication, management, 
+and documentation. 
+Industry & Entrepreneurship Preparation: Reflected in COs on innovation, sustainability, 
+and lifelong learning. 
+ 
+Conclusion 
+This chapter provides an in-depth understanding of the project workflow, including Mini, 
+Minor, and Major projects, and outlines the project review process. Following this structured 
+approach ensures efficient and effective project execution, preparing students for professional 
+careers and research opportunities. 
+--- page 14 ---
+14 
+ 
+CHAPTER 3: ROLES & RESPONSIBILITIES 
+A successful project execution requires clear role definitions  and efficient collaboration  
+among various stakeholders. This chapter outlines the responsibilities of different entities 
+involved in the project lifecycle, including the Project Coordination & Evaluation 
+Committee (PCEC) , Project Supervisor, Students, and  the Project Coordination and 
+Evaluation Committee. 
+ 
+3.1 Process for Formation of the Project Coordination and Evaluation 
+Committee (PCEC) 
+In order to ensure structured coordination, effective monitoring, and quality evaluation of academic 
+and industry-oriented projects undertaken by students and faculty, a Project Coordination and 
+Evaluation Committee (PCEC) is formed through the following systematic process: 
+ 
+1. Proposal for Committee Formation 
+ The Head of Department (HoD) initiates the need for forming the PCEC by presenting a 
+proposal highlighting: 
+ The objectives of the committee 
+ Scope of work 
+ Expected benefits to students, faculty, and the department 
+2. Defining the Structure of the Committee 
+The structure of the committee is pre-defined, keeping in mind the multidisciplinary nature of projects 
+and the need for effective evaluation. The typical composition includes: 
+ Project Supervisors (Faculty Guides) – Provide domain-specific guidance. 
+ Industry Experts (if applicable) – Offer industry insights. 
+ Interdisciplinary faculty – These faculty members provide cross-domain insights , 
+ensuring the project benefits from a multidisciplinary approach. 
+ Department Head/Deputy Head – Ensures alignment with academic objectives. 
+ Senior Faculty Member nominated by HoD – Provides additional academic oversight. 
+ 
+3. Nomination of Committee Members 
+ Faculty members are nominated based on the following criteria: 
+o Technical and domain expertise 
+o Prior experience in guiding projects or research work 
+o Involvement in innovation, entrepreneurship, or industry collaboration 
+ Nominations are either proposed by the HoD or recommended by a faculty panel. 
+--- page 15 ---
+15 
+ 
+4. Administrative Approval 
+ The list of nominated members is forwarded to the Principal/Director/Dean (Academics) for 
+formal approval. 
+ Upon approval, a formal Office Order is drafted, including: 
+o Names and designations of committee members 
+o Assigned roles 
+o Duration/tenure of the committee 
+o Scope and responsibilities of the PCEC 
+5. Circulation and Notification 
+ The approved Office Order is circulated among all stakeholders including: 
+o Faculty members 
+o Students (especially those in project phases) 
+o Academic and administrative staff 
+ A copy is archived for future reference in departmental records. 
+6. Orientation and First Meeting 
+ An official meeting is convened by the HoD/Chairperson to: 
+o Introduce members 
+o Discuss committee responsibilities 
+o Finalize project proposal formats, evaluation rubrics, review schedules, and 
+documentation standards 
+7. Annual Review and Reconstitution 
+ At the end of the academic year, the performance of the PCEC is reviewed. 
+ Based on feedback and project outcomes, the committee may be: 
+o Continued with existing members 
+o Reconstituted with new nominations 
+o Modified in structure or responsibilities as per departmental requirements 
+ 
+3.2 Role of Project Coordination & Evaluation Committee (PCEC) 
+The Project Coordination & Evaluation Committee (PCEC)  is responsible for overseeing and 
+managing project activities , ensuring smooth execution, and facilitating communication between 
+students, faculty, and external stakeholders. The committee ensures that projects are aligned with 
+academic objectives, industry standards, and interdisciplinary collaboration. 
+Key Responsibilities: 
+1. Project Planning & Execution 
+ Define project timelines and milestones to ensure systematic execution. 
+ Coordinate with faculty supervisors, interdisciplinary faculty, and students for progress 
+tracking. 
+--- page 16 ---
+16 
+ 
+ 
+2. Allocation of Faculty Supervisors & Interdisciplinary Faculty 
+ Assign faculty supervisors based on domain expertise and project requirements. 
+ Ensure balanced workload distribution among faculty members. 
+ Identify and integrate interdisciplinary faculty  for cross -domain guidance, incorporating 
+experts from AI, IoT, Electronics, Mechanical, Biotechnolog y, and Cybersecurity  for 
+holistic project development. 
+3. Monitoring & Evaluation 
+ Organize regular progress review meetings to assess project milestones. 
+ Ensure adherence to deadlines, quality standards, and academic integrity. 
+ Conduct mid-term evaluations with industry experts, faculty supervisors, and interdisciplinary 
+members to ensure project feasibility and progress. 
+4. Guidelines & Documentation 
+ Provide students with detailed project guidelines, formats, and evaluation rubrics. 
+ Ensure proper documenta tion, including proposals, reports, presentations, and research 
+papers. 
+5. Facilitating Resources & Infrastructure 
+ Arrange software tools, hardware components, laboratory access, and computational 
+resources. 
+ Assist students in obtaining necessary approvals and ethical clearances for project execution. 
+6. Industry & External Collaboration 
+ Facilitate guest lectures, workshops, and mentorship programs with industry experts. 
+ Explore collaborations with research labs, funding agencies, and industry partners  for 
+potential real-world applications. 
+ Encourage participation in industry-sponsored projects, internships, and funding 
+opportunities. 
+7. Final Evaluation & Grading 
+ Organize final presentations, prototype demonstrations, and viva-voce assessments. 
+ Ensure fair and transparent evaluation based on originality, technical execution, and impact. 
+8. Ensuring Achievement of Defined Outcomes 
+ Ensure projects lead to tangible results such as research publications, patents, industry 
+collaborations, or prototype development. 
+ Encourage students to present their work in conferences, file patents, or explore 
+commercialization opportunities. 
+ Facilitate mentorship and expert guidance  to align projects with academic and industry 
+standards. 
+--- page 17 ---
+17 
+ 
+ 
+ 
+Figure 1: Flowchart of Project Identification and Allotment Process by PCEC 
+By integrating faculty from multiple disciplines, engaging with industry experts, and maintaining a 
+structured evaluation process, the PCEC plays a pivotal role in driving innovation, quality, and real-
+world impact in student projects. 
+ 
+3.3 Role of Project Supervisor/Co-Supervisor (Faculty Guide) 
+The Faculty Guide (Project Supervisor) plays a crucial role in guiding students throughout 
+the project lifecycle, ensuring that they adhere to academic standards  and industry 
+expectations. 
+ Supervisor Allocation (Compulsory) 
+ Every project must have: 
+o One primary supervisor (faculty). 
+o One co-supervisor who is an alumni of the institute (compulsory). 
+
+--- page 18 ---
+18 
+ 
+Key Responsibilities: 
+1. Synopsis Evaluation & Approval Process 
+ Guide students in preparing and refining the project synopsis/summary. 
+ Ensure the synopsis is submitted to the project committee/coordinator within the 
+specified timeline. 
+ Verify that the synopsis includes clear objectives, methodology, and expected 
+outcomes. 
+ Provide necessary feedback and approvals for further project execution. 
+2. Project Approval & Feasibility Analysis: 
+ Evaluate the feasibility of the proposed project. 
+ Ensure alignment with academic objectives and industry needs. 
+3. Technical & Conceptual Guidance: 
+ Provide technical expertise and suggest appropriate methodologies. 
+ Supervisor students in research, literature review, and best practices. 
+4. Regular Monitoring & Feedback: 
+ Conduct weekly/monthly review meetings. 
+ Provide feedback on project progress, suggesting improvements wherever needed. 
+5. Ensuring Ethical & Quality Standards: 
+ Promote ethical research practices and originality (plagiarism-free work). 
+ Ensure that students maintain high-quality coding, documentation, and reporting. 
+6. Guiding & Problem Solving: 
+ Assist students in overcoming technical and research challenges. 
+ Encourage innovation, critical thinking, and interdisciplinary learning. 
+7. Final Review & Evaluation: 
+ Assist students in preparing final reports, presentations, and code documentation. 
+ Evaluate student performance based on research depth, execution, and innovation. 
+8. Ensuring Final Project Outcomes 
+ 
+ Supervisors must ensure that projects under their guidance achieve tangible outcomes 
+such as publications, patents, prototype development, or design innovations. 
+ They should provide necessary mentorship, resources, and feedback to align projects 
+with academic, research, and industry standards. 
+  
+ 
+--- page 19 ---
+19 
+ 
+3.4 Role of Students 
+Students play a pivotal role in project execution, as they are responsible for designing, 
+developing, and implementing the project under the guidance of faculty Guides. 
+Key Responsibilities: 
+1. Project Selection & Proposal Submission: 
+ Identify a relevant and feasible project topic  from the topics circulated by the 
+department Project Coordination and Evaluation Committe. 
+ Conduct an initial literature review and feasibility study. 
+ Submit a well-defined project proposal for approval. 
+ If any student/ group wants to opt a different project, then submit the proposal to the 
+Project Coordination and Evaluation Committe. 
+ Project List Preparation 
+The following sources will be used to generate a pool of project ideas: 
+ Step 1: 
+o The Project Coordinator will circulate a list of Smart India Hackathon (SIH) 
+problem statements to students. 
+o A briefing session will be organized to help students understand these problems. 
+ Step 2: 
+o Co-supervisors (Alumni) will also submit relevant problem statements. 
+ Step 3: 
+o Faculty Supervisors will provide their own list of potential project topics. 
+ Step 4: 
+o The Project Coordinator will compile all submitted topics into a single, 
+consolidated list. 
+o This final list will be made available to students for project selection. 
+ Step 5: 
+o Students are also encouraged to propose self-identified project ideas based on their 
+interests, industry exposure, research aspirations, or community needs. 
+o These self-proposed topics must be innovative, feasible, and aligned  with the overall 
+learning outcomes and program objectives. 
+o All such project proposals will be subject to approval by the Faculty Supervisor and 
+Project Coordinator to ensure relevance, scope, and academic rigor. 
+o Note: Student preferences and faculty suggestions  will both be taken into account 
+during the allocation process. 
+2. Teamwork & Collaboration: 
+ Form an effective project team (2-4 members per group). 
+ Assign clear roles and responsibilities within the team. 
+3. Timely Execution & Adherence to Deadline: 
+ Follow the project timeline set by the department. 
+ Complete design, development, and testing phases on schedule. 
+--- page 20 ---
+20 
+ 
+4. Regular Reporting & Documentation: 
+ Maintain a project journal/logbook to record progress. 
+ Submit interim reports, presentations, and final documentation. 
+5. Implementation & Technical Development: 
+ Develop a working prototype, model, or software application. 
+ Conduct testing, debugging, and performance analysis. 
+6. Ethical & Professional Conduct: 
+ Ensure originality and avoid plagiarism. 
+ Follow ethical guidelines, including proper citations and references. 
+7. Final Presentation & Demonstration: 
+ Prepare for final project defense (viva-voce, demo, report submission). 
+ Ensure clarity and effectiveness in presenting findings and results. 
+Conclusion 
+This chapter defines the roles and responsibilities of all stakeholders involved in project 
+execution. A well -structured approa ch ensures that students gain maximum learning while 
+adhering to academic standards and industry expectations. By following the defined guidelines, 
+students can successfully execute projects, gaining practical exposure and research experience. 
+  
+--- page 21 ---
+21 
+ 
+CHAPTER 4:  PROJECT SELECTION & 
+ALLOCATION PROCESS 
+The Project Selection and Allocation Process serves as the foundation for executing projects 
+in a structured and systematic manner. This chapter outlines the step-by-step process involved 
+in identifying project topics, assigning faculty Guides, and finalizing project teams while 
+ensuring alignment with academic goals and students' career interests. 
+4.1 Project Coordination & Evaluation Committee & 
+Identification of Project Coordinator 
+ The Project Coordination & Evaluation Committee  shall be formed by first week of 
+commencement of session and will include HOD, Deputy Head, Senior Professors, 
+and Project Coordinators. 
+ The appointed Project Coordinator(s) will oversee project-related activities, ensuring 
+smooth execution and compliance with guidelines. 
+ All alumni co-supervisors will actively participate in the project evaluation process. 
+Deadline: First Week of Academic Session (like for 2025-26 its August First Week) 
+ 
+4.2 Collecting Specialization Areas (Students & Faculty) 
+The first step in the selection process is identifying the specialization areas of both faculty 
+and students to ensure project alignment with their domain expertise and interests. 
+Steps Involved: 
+ Faculty members will submit their areas of specialization  (e.g., IoT, AI, ML, 
+Cybersecurity, Blockchain, Cloud Computing, Web Development, etc.) to department 
+project coordinator. 
+ Students express their preferred areas of interest  via a Google form / MS Forms  or 
+written submission floated by department project coordinator.  
+ The Project Coordinator compiles the data into a centralized database  for further 
+processing. 
+ 
+4.3 Faculty Submission of Problem Statement (Min 5 Per 
+Faculty) 
+Based on their expertise, each faculty member must propose a minimum of five project titles 
+along with brief descriptions. (As per student and faculty ratio no of project titles may increase. 
+It includes 70% for mini project and 30% for minor project and major project). 
+--- page 22 ---
+22 
+ 
+Format 3: Project Proposals Format from Faculty Members 
+ 
+Sample of Problem Statement List: 
+Problem Statement 
+ 
+Domain Expected 
+Outcome 
+Complexity 
+AI-Driven Virtual Health Assistant for 
+Personalized Diagnostics and Consultation 
+IoT Working 
+Prototype 
+Intermediate 
+Decentralized and Blockchain-Enabled Electoral 
+System for Tamper-Proof Voting 
+AI/ML Research Paper Advanced 
+Autonomous Smart Farming System Integrating 
+IoT, AI, and Edge Computing 
+Blockchain Patent Advanced 
+Advanced AI-Powered Cybersecurity Framework 
+for Real-Time Threat Detection and Mitigation 
+Cloud 
+Computing 
+Product 
+Development 
+Intermediate 
+AI-Driven Virtual Health Assistant for 
+Personalized Diagnostics and Consultation 
+Web 
+Development 
+Product+ 
+Research Paper 
+Basic 
+Deadline: Fourth Week of Academic Session 
+ 
+4.4 Defining Project Outcomes 
+Each project should have a well-defined outcome to measure its success. This encourages 
+students to align their projects with academic and industry goals. 
+ A department-level competition will be held to evaluate and select top projects. 
+These selected projects will: 
+o For every batch of 60 students, the top 2  projects will be selected as 
+departmental finalists for further recognition or representation in events such as 
+internal project showcases, Smart India Hackathon, IEEE conferences, or 
+industry collaborations. 
+o In exceptional cases, where more than two projects in a batch of 60 demonstrate 
+outstanding merit, additional selections may be approved at the discretion of the 
+PCEC Chairman, based on evaluation committee recommendations.  
+o Be evaluated by industry experts. 
+S
+.
+N
+o
+. 
+Problem 
+Statement 
+ 
+Brief 
+Abstract 
+(3-4 
+lines) 
+ 
+Domain/Technolog
+y Used 
+Expected 
+Outcomes 
+(Research 
+Paper/ 
+Product/Patent, 
+etc.) 
+Level of 
+Complexity 
+(Basic, 
+Intermediate, 
+Advanced) 
+Specializ
+ation 
+Areas  
+Number 
+of 
+Students 
+Required 
+Contact 
+Number 
+Cost of 
+Project 
+(If 
+Applicabl
+e) 
+1
+. 
+         
+2
+. 
+         
+3          
+--- page 23 ---
+23 
+ 
+ On the same day: 
+o Top 30 projects across departments will be awarded in a valedictory 
+function. 
+ A dedicated IPR/Patent team will also: 
+o Review and identify projects with patent potential. 
+Types of Project Outcomes: 
+ Research Paper Publication – For research-based projects with novel methodologies. 
+ Product Development  – Software or hardware -based products for real -world 
+applications. 
+ Patent Filing – Innovative projects with patent potential. 
+ Prototype Development – Working models or PoC (Proof of Concept). 
+ Technical Reports & Documentation – Comprehensive reports detailing technical 
+processes. 
+ Software Application Development: Full-fledged applications for specific use cases. 
+ Technical Report & Case Study: Detailed analysis of a problem and its solution. 
+ Any other points 
+Deadline: After First Presentation (Synopsis Presentation) 
+ 
+4.5 Floating Projects to Students 
+Once the project titles are submitted and outcomes are defined, the list is floated to students 
+via the department portal, notice board, or Google form/MS Forms by Project Coordination 
+and Evaluation Committee/ project coordinator. 
+Deadline: 1st week of last month of ODD semester for Mini and 1 st week of last month of 
+EVEN semester for Minor project  
+1st Week of July for Major Project  
+ 
+*Special Case (If a student chooses not to continue with the Minor Project in the 8th semester, 
+prior permission must be obtained from the PCEC Committee Chair) 
+ 
+4.6 Students Team Formation 
+The Project Coordination & Evaluation Committee  will communicate guidelines to st udents 
+regarding team formation. Each team will consist of 2-4 students, assigned based on their 
+interests and mapped to the provided project allocation list. To promote an interdisciplinary 
+project culture at NIET , at least 20% of the projects must be interdisciplinary. Every 
+student in a team will have a fair opportunity to serve as a team leader on a rotational basis. 
+Once teams are formed, the Project Coordination & Evaluation Committee will review and 
+finalize the list on a first -come, first -served (FCFS) basis . The final team list will be 
+announced via the Notice Board or email. 
+--- page 24 ---
+24 
+ 
+*Special Case (In reference to Team size approved by PCEC Committee) 
+Deadline: 2nd week and 3rd Week of last month of ODD semester for Mini/Major Project 
+and EVEN semester for Minor project (Ex for Even its December 1st Week) 
+ 
+4.7 Project Selection by Students 
+Students can select projects through two methods: 
+1. Choose from Faculty-Provided List: 
+ Students select projects from the floating list based on their area of interest. 
+ Teams are formed with 2-4 members per project. 
+2. Propose Own Project Ideas: 
+ Students can submit their own project proposals to PCEC. 
+ Proposals should include a project title, abstract, domain, and expected outcomes. 
+ Such proposals should undergo for approval by the Project Coordination and 
+Evaluation Committee. 
+ Proposed projects must align with departmental research areas  and faculty 
+specializations. 
+Deadline: Last week of last month of ODD semester for Mini and Major project  and 
+EVEN semester for Minor project. 
+ 
+4.8 Review & Approval by Project Coordination and 
+Evaluation Committee 
+The Project Coordination and Evaluation Committee evaluates both faculty-provided 
+projects and student-proposed ideas based on: 
+ Feasibility 
+ Innovation 
+ Technical Complexity 
+ Ethical Considerations 
+ Expected Outcomes 
+If required, the Committee may recommend modifications to improve project feasibility and 
+quality. 
+The Committee then provides one of the following decisions: 
+Status Description 
+--- page 25 ---
+25 
+ 
+Approved Project is approved without changes. 
+Approved with Modifications Minor changes recommended before final approval. 
+Rejected Project does not meet feasibility or relevance requirements. 
+Deadline: 2nd week of semester (Synopsis Presentation) 
+ 
+4.9 For Rejected Projects 
+Due to any reason, if any project proposal gets rejected then faculty members/supervisors/students 
+are advised to submit their revised project proposals to Project Coordination and Evaluation 
+Committee. 
+Deadline: 3rd Week of Semester 
+ 
+4.10 Supervisor Allocation Based on Domain 
+After project approval, the Project Coordinator allocates faculty Guides to each student 
+group based on: 
+ 
+ Faculty Specialization 
+ Project Domain 
+ Faculty Workload 
+ Student Preferences (if any) 
+The allocation process is transparent and ensures equal distribution of projects among faculty 
+members. 
+Deadline: 2nd/ 3rd week of Semester 
+ 
+4.11 Invitation of Experts from other Departments 
+ Experts from relevant departments will be invited to provide insights, mentorship, 
+and evaluation support for interdisciplinary projects. 
+ Their role will include guiding students, reviewing project progress, and offering 
+constructive feedback. 
+ Add students from other department to enhances Inter disciplinary research 
+--- page 26 ---
+26 
+ 
+ 
+Deadline: 2nd/3rd Week of Semester 
+ 
+4.12 Procedure to change the supervisor/Project/Team 
+Members 
+ In case of valid concerns, students can submit a formal request to the Project 
+Coordination and Evaluation Committee for changing their name or project 
+supervisor.  
+ The request will be reviewed through interactions with the supervisor and students, and 
+necessary steps will be taken accordingly. 
+Criteria for Change: 
+A change in Supervisor, Project, or Team Members will be considered under the following 
+conditions: 
+1. Supervisor Change: 
+ Unavailability of the assigned supervisor due to administrative or academic 
+responsibilities. 
+ Misalignment of expertise with the project domain. 
+ Any other valid concern approved by the Project Coordination and Evaluation 
+Committee. 
+2. Project Change: 
+ The proposed project is found to be infeasible or lacks sufficient resources. 
+ A major shift in research interests or technological constraints. 
+ A strong justification is provided with supporting documents. 
+3. Team Member Change: 
+ A team member is unable to continue due to academic, disciplinary, or medical 
+reasons. 
+ Conflict within the team that cannot be resolved through mediation. 
+ Any other valid reason accepted by the Project Coordination and Evaluation 
+Committee. 
+Process for Change Request: 
+1. Request Submission: 
+ The student/team submits a formal written request to the Project 
+Coordination and Evaluation Committee stating the reason for the change. 
+ Supporting documents (if applicable) should be attached. 
+2. Review by Project Coordination and Evaluation Committee: 
+--- page 27 ---
+27 
+ 
+ The Project Coordination and Evaluation Committee schedules an 
+interaction with the supervisor and students involved. 
+ The feasibility and necessity of the request are evaluated. 
+3. Decision & Approval: 
+ If the request is approved, necessary modifications are made in the project 
+allocation list. 
+ If the request is denied, feedback is provided to the student/team. 
+4. Implementation & Documentation: 
+ The updated supervisor/project/team details are formally communicated to 
+all stakeholders. 
+ The final list is recorded and submitted to the Director Academics for official 
+documentation. 
+ 
+
+--- page 28 ---
+28 
+ 
+Figure 2: Flowchart for Approval Process of Minor Project Withdrawal Request 
+Deadline: 3rd Week of Semester 
+ 
+4.13 Project Progress Monitoring 
+ The Project Coordination and Evaluation Committee will conduct periodic 
+progress reviews to ensure timely completion of project milestones. 
+ In the 4th semester, 6th Semester and 7th Semester, three progress presentations 
+for Mini Project and Minor Project will be conducted to track student performance and 
+ensure timely project completion and for Major Project three progress presentations. 
+Project Progress Monitoring Schedule 
+ 4th Semester (Mini Project) 
+ 1st Presentation: ___ 2nd, 3rd   & 4th Week of February  
+ 2nd Presentation: ___ 2nd, 3rd   & 4th Week of March 
+ 3rd Presentation: ___ 2nd, 3rd   & 4th Week of April 
+ 
+ 6th Semester (Mini Project) 
+ 1st Presentation: ___ 2nd, 3rd   & 4th Week of February  
+ 2nd Presentation: ___ 2nd, 3rd   & 4th Week of March 
+ 3rd Presentation: ___ 2nd, 3rd   & 4th Week of April 
+ 7th Semester (Minor Project) 
+ 1st Presentation: ___ 2nd, 3rd   & 4th Week of September  
+ 2nd Presentation: ___ 2nd, 3rd   & 4th Week of October 
+ 3rd Presentation: ___ 2nd, 3rd   & 4th Week of November 
+ 8th Semester (Major Project) 
+ 1st Presentation: ___ 2nd, 3rd   & 4th Week of March 
+ 2nd Presentation: ___ 2nd, 3rd   & 4th Week of April 
+ 3nd Presentation: ___ 2nd, 3rd   & 4th Week of May 
+ 
+ 
+ 
+--- page 29 ---
+29 
+ 
+4.14 Submission of final status to Director Academics 
+ The final project allocation list and progress reports will be submitted to the 
+Director Academics before the end-semester examination of the 4th semester , 
+6th Semester, 7th Semester and 8th Semester. 
+ To facilitate smooth execution, HODs may allocate 2 -4 hours per week  in the 
+timetable for project -related work and department will try to prepare a common 
+time table for all sections, so that students of different sections will work together 
+and faculty members can guide properly. 
+ 
+Deadline: Last week of Semester 
+Format 4:  Final List Submission 
+Project Title Student Group Members Supervisor Name Outcome Status 
+Smart Irrigation System A, B, C Prof. X Prototype Approved 
+Sentiment Analysis D, E Prof. Y Research Paper Approved 
+Secure File Sharing F, G, H Prof. Z Patent Approved 
+ 
+  
+--- page 30 ---
+30 
+ 
+ 
+Figure 3: Flow Chart for Project Life Cycle 
+Conclusion 
+The Project Selection and Allocation Process  is a critical step in ensuring the smooth 
+execution of academic projects. By following this structured process, the department ensures 
+that students engage in projects aligned with their interests, supervisor by experienced faculty, 
+and contributing to both academic and industry domains. 
+ 
+
+--- page 31 ---
+31 
+ 
+CHAPTER 5: MINI PROJECT 
+GUIDELINES (4th & 6th SEMESTER) 
+Mini projects serve as an essential experiential learning  component, helping students to 
+develop practical skills, gain industry exposure, and strengthen their research abilities. These 
+projects are categorized based on their scope, duration, and expected outcomes. 
+Semester Project Type Marks Allocation 
+4th Sem Mini Project 50 Marks (Internal) 
+6th Sem Mini Project 50 Marks (Internal) 
+5.1 Introduction 
+Mini projects form a vital element of the academic curriculum, bridging the gap between 
+theoretical foundations and practical applications. They aim to nurture critical thinking, 
+creativity, technical acumen, and collaborative skills among students. 
+5.2. Objectives 
+The primary goals of mini projects are to: 
+ Facilitate problem-solving through practical application. 
+ Enhance students’ ability to design, develop, and implement technological solutions. 
+ Build teamwork, communication, and project management skills. 
+ Promote exploration of emerging domains like AI, IoT, Cybersecurity, CSBS , and 
+Data Science. 
+5.3 Scope and Structure 
+5.3.1 Team Composition 
+ Teams should consist of 3–4 students. 
+ Cross-disciplinary teams are encouraged (with prior approval). 
+ A Team Leader must be appointed for communication and coordination. 
+ Each team is assigned a faculty supervisor. 
+5.3.2 Project Selection Criteria 
+ Relevance to curriculum, industry, or societal needs. 
+ Originality, innovation, and feasibility. 
+ Final topic selection requires mentor and departmental approval. 
+5.3.3 Deliverables 
+--- page 32 ---
+32 
+ 
+ Abstract, Design Blueprint, Implementation Report, Demo Video, Final 
+Presentation, and Codebase (with documentation). 
+5.4 Types of Projects and Their Distinctions 
+Student projects at NIET are structured to reflect disciplinary strengths, academic goals, and 
+industry relevance. Projects are differentiated by academic orientation, purpose, and expected 
+outcomes. 
+5.4.1. Project Types as per Discipline 
+1. Computing Branches (e.g., CSE, IT, CSBS, AI/ML, DS, AI, Cloud, IoT, 
+Cybersecurity): 
+Projects typically involve: 
+ Software development and system integration 
+ Data analytics and algorithmic problem-solving 
+ Emerging technologies like AI/ML, Blockchain, etc. 
+2. Non-Computing Branches (e.g., ECE, ME, Biotechnology, MBA): 
+Projects often focus on: 
+ Hardware prototyping or circuit/system design 
+ Process optimization 
+ Societal or environmental applications 
+     Note: Evaluation parameters and outcomes vary based on disciplinary expectations. 
+5.4.2. Interdisciplinary Projects 
+ Purpose: Integrate knowledge across domains to address real-world or research-
+based challenges. 
+ Scope: Broad, incorporating multiple courses and methodologies. 
+ Focus Areas: 
+o Research and innovation 
+o Critical thinking and real-life implementation 
+ Types: 
+o Research-Based (e.g., academic inquiry, dissertation-style) 
+o Creative (e.g., new tools/products) 
+o Service-Learning (e.g., community engagement projects) 
+ Timeline: One full semester or more, usually in the final year. 
+ Evaluation: Holistic review of innovation, documentation, and societal value. 
+5.5. Extended Guidelines and Quality Assurance 
+Project Guidelines and Evaluation Parameters 
+--- page 33 ---
+33 
+ 
+ Project Selection: 
+Students may choose faculty-recommended topics or propose original ideas, subject 
+to approval by the Project Coordination & Evaluation Committee (PCEC). 
+ Team Formation: 
+Teams of 2–4 students are required. At least 20% of the projects should involve 
+interdisciplinary collaboration. 
+ Supervision: 
+All projects must have a faculty supervisor. For 50% or more projects, co-
+supervision by industry experts or alumni is encouraged to enrich industry linkage. 
+ Review Process: 
+1. Review 1: Problem definition, objective clarity, literature survey 
+2. Review 2: Methodology and implementation status 
+3. Review 3: Final outcome, documentation, and presentation 
+ Documentation: 
+ Logbooks (physical or digital) 
+ Formal reports in department-prescribed format 
+ Demo videos (5–8 minutes) 
+ GitHub/Codebase uploads 
+ Expected Outcomes: 
+ Research-Based: Whitepaper, publication, patent 
+ Application-Oriented: Product, software, prototype 
+ Industry-Based: Use case implementation, technical solution 
+ Evaluation: 
+ Joint assessment by internal (faculty) and external (industry/academic expert) 
+reviewers 
+ Based on innovation, technical depth, societal relevance, documentation, 
+and presentation 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+--- page 34 ---
+34 
+ 
+5.6    Format 5:  Students Project Allocation Details 
+ 
+ 
+ 
+ 
+Noida Institute of Engineering and Technology (Autonomous) 
+School Name ………………………………………………………………………… 
+Department Name …………………………………………………………………… 
+B-Tech Mini Projects Report-Academic Year: 202-202: IV Year B-Tech -  CSBS Section A 
+2025-2026 Batch 
+S No Batch 
+No 
+Enroll No Name of the Student Title of the 
+Project 
+Place of 
+work 
+Internal 
+Guide 
+Project Type Alumni/Industry 
+Person Name (If 
+any associated) 
+Outcomes 
+(Publication 
+/ Patent) 
+Factors 
+Considered 
+Mapping 
+with POs and 
+PSOs 
+       POs PSOs 
+1 E1 0122CSBS04 M Vamshi Dathu Design and 
+Verification 
+of UART 
+Using 
+System 
+Verilog 
+NIET, 
+GREATER 
+NOIDA 
+Ms. 
+Garima 
+Jain 
+Software   Research 
+Application 
+1-12 1,2 
+2 0122CSBS05 R Eeswar   
+3 0122CSBS06 V Brahmani   
+4 E2    NIET, 
+GREATER 
+NOIDA 
+ Software   Research 
+Application 
+1-12 1,2 
+5     
+6     
+7 E3    NIET, 
+GREATER 
+NOIDA 
+ Software/Hardware   House 
+Appliances 
+1-12 1,2 
+8     
+9     
+10 E4    NIET, 
+GREATER 
+NOIDA 
+ Software/Hardware   Safety 1-12 1,2 
+11     
+12     
+13 E5    NIET, 
+GREATER 
+NOIDA 
+ Software   Research 
+Application 
+1-12 1,2 
+14      
+15      
+--- page 35 ---
+35 
+ 
+Semester (IV) 
+5.7 B.Tech. Project Presentation and Evaluation Schedule of B.Tech-
+Project 
+4th-Semester Presentation Schedule 
+Presentation Goals Schedule 
+1st 
+• Title finalization 
+• Problem Statement 
+• Literature Survey 
+• Objective 
+As mentioned in 4.13 
+2nd • Methodology As mentioned in 4.13 
+3rd • Implementation As mentioned in 4.13 
+Note: If the department reschedules presentations, permission must be obtained from 
+the Director (Academic). 
+4th-Semester Evaluation Procedure (50-Marks) 
+1st , 2nd and 3rd presentation will be given by the students in front of Departmental Project 
+Coordinator and Evaluation Committee (PCEC) in 4th semester addressing short- and long-
+term goals of the project. Presentation on synopsis followed with literature review would be 
+presented. Departmental Project Coordinator and Evaluation  Committee (PCEC) will 
+assess their presentations on the basis of innovative project ideas, feasibility, and d emand of 
+the project proposals. Evaluation of marks is based on criteria defined in Format-6.  
+4th –Semester Internal Project Marks Allocation 
+Subject Code Subject L T P PS Marks Total Marks 
+BCSE0459 Mini 
+Project 
+0 0 2 50 50 
+ 
+ 
+ 
+--- page 36 ---
+36 
+ 
+Format 6: 4th -Semester Evaluation Criteria (50-Marks) 
+ 
+Evaluation 
+Criteria 
+Problem 
+Statement 
+(Synopsis) 
+(Review 1) 
+Methodology 
+used  
+ 
+(Review 2) 
+Evaluation 
+Criteria 
+ 
+(Review 3) 
+Presentation Documentation  
+Marks 5 10 20 10 5 
+Total  Marks 50 
+ 
+Assessment 
+Components 
+Excellent (S) Good (A) Satisfactory 
+(B) 
+Unsatisfactory 
+(C) 
+ 
+POs 
+Mapped 
+Problem Statement 
+(Synopsis) 
+(Review 1) 
+Weightage 
+(10%) 
+Clearly defined 
+problem statement 
+meeting all the 
+objectives of the mini 
+project. 
+(80 to 100%) 
+Clearly defined 
+problem statement 
+meeting most of the 
+objectives. 
+(60 to 80%) 
+ 
+Problem statement 
+satisfying few 
+objectives. 
+(40 to 60%) 
+ 
+Problem statement 
+is not meeting the 
+objectives. 
+(0 to 40%) 
+ 
+ 
+PO1, PO2, 
+PO4, PO6, 
+PO7, PO11 
+ 
+Methodology used 
+(Review 2) 
+Weightage 
+(20%) 
+ 
+Methodology with 
+clearly defined input, 
+expected output and 
+functionality. 
+(80 to 100%) 
+Methodology with 
+clearly defined 
+input, functionality, 
+and satisfactory 
+outcomes. 
+(60 to 80%) 
+Methodology with 
+satisfactory 
+outcomes but 
+functionality not so 
+clearly defined. 
+(40 to 60%) 
+Methodology with 
+no proper 
+specification on 
+input and expected 
+output. 
+(0 to 40%) 
+ 
+ 
+PO1, PO2, 
+PO3, PO4, 
+PO5, PO7, 
+PO11 
+ 
+Implementation 
+(Review 3) 
+Weightage 
+(40%) 
+ 
+All required concepts 
+implemented 
+meeting objectives. 
+(80 to 100%) 
+ 
+Most of concepts 
+implemented 
+meeting objectives. 
+(60 to 80%) 
+ 
+Few concepts 
+implemented as per 
+objectives. 
+(40 to 60%) 
+ 
+No functionality 
+implemented 
+meeting 
+objectives. 
+(0 to 40%) 
+ 
+PO1, PO2, 
+PO3, PO4, 
+PO5, PO7, 
+PO11 
+ 
+Presentation 
+Weightage 
+(20%) 
+ 
+Excellent 
+presentation with 
+result discussion. 
+(80 to 100%) 
+ 
+Good presentation 
+with result 
+discussion. 
+(60 to 80%) 
+ 
+Satisfactory 
+presentation with 
+result discussion. 
+(40 to 60%) 
+ 
+Unsatisfactory 
+presentation with 
+result discussion. 
+(0 to 40%) 
+ 
+ 
+PO10 
+ 
+Documentation 
+(Report 
+Submission) 
+Weightage 
+(10%) 
+ 
+Clearly and 
+effectively 
+documented including 
+descriptions of all 
+concepts. 
+(80 to 100%) 
+ 
+Clearly documented 
+including 
+descriptions of all 
+concepts. 
+(60 to 80%) 
+Basic    
+documentation has 
+been completed 
+including 
+descriptions of all 
+concepts. 
+(40 to 60%) 
+ 
+ 
+No documentation 
+included. 
+(0 to 40%) 
+ 
+ 
+PO10, 
+PO11 
+--- page 37 ---
+37 
+ 
+ 
+Format 7: 4th Semester Internal Project Marks Allocation  
+ 
+ 
+Project Title Supervisor Name Student Roll No. Student Name Total Marks (50) 
+  1.   
+  2.   
+ 
+Format 8: Project Progress Format for 4th & 6th Semester (Session) 
+Project Progress Format for 4th Semester (Session: ________)   
+          
+Project ID: ___________________________      
+Title of the Project: ______________________________________________________  
+Supervisor Name: ______________________________________________________   
+Details of Students:         
+          
+S. 
+No 
+Name of 
+Students 
+University 
+Enroll. 
+Number 
+Section Mobile 
+Number Date Supervisor’s 
+Signature 
+Project 
+Coordinator 
+Signature 
+Outcome 
+of Project 
+(4th Sem 
+Achieved/
+Not) 
+Remarks 
+1         
+          
+2         
+3         
+4         
+5         
+  
+1             
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+2           
+3           
+4           
+5           
+ 
+ 
+ 
+ 
+--- page 38 ---
+38 
+ 
+Semester (VI) 
+5.7 B.Tech. Project Presentation and Evaluation Schedule of B.Tech-
+Project 
+6th-Semester Presentation Schedule 
+Presentation Goals Schedule 
+1st 
+• Title finalization 
+• Problem Statement 
+• Literature Survey 
+• Objective 
+As mentioned in 4.13 
+2nd • Methodology As mentioned in 4.13 
+3rd • Implementation As mentioned in 4.13 
+Note: If the department reschedules presentations, permission must be obtained from 
+the Director (Academic). 
+6th-Semester Evaluation Procedure (50-Marks) 
+1st , 2nd and 3rd presentation will be given by the students in front of Departmental Project 
+Coordinator and Evaluation Committee (PCEC) in 4th semester addressing short- and long-
+term goals of the project. Presentation on synopsis followed with literature review would be 
+presented. Departmental Project Coordinator and Evaluation  Committee (PCEC) will 
+assess their presentations on the basis of innovative project ideas, feasibility, and demand of 
+the project proposals. Evaluation of marks is based on criteria defined in Format-9.  
+6th –Semester Internal Project Marks Allocation 
+Subject Code Subject L T P PS Marks Total Marks 
+BCSE0659 Mini 
+Project 
+0 0 2 50 50 
+ 
+ 
+ 
+--- page 39 ---
+39 
+ 
+Format 9: 6th -Semester Evaluation Criteria (50-Marks) 
+ 
+Evaluation 
+Criteria 
+Problem 
+Statement 
+(Synopsis) 
+(Review 1) 
+Methodology 
+used  
+ 
+(Review 2) 
+Evaluation 
+Criteria 
+ 
+(Review 3) 
+Presentation Documentation  
+Marks 5 10 20 10 5 
+Total  Marks 50 
+ 
+Assessment 
+Components 
+Excellent (S) Good (A) Satisfactory 
+(B) 
+Unsatisfactory 
+(C) 
+ 
+POs 
+Mapped 
+Problem Statement 
+(Synopsis) 
+(Review 1) 
+Weightage 
+(10%) 
+Clearly defined 
+problem statement 
+meeting all the 
+objectives of the mini 
+project. 
+(80 to 100%) 
+Clearly defined 
+problem statement 
+meeting most of the 
+objectives. 
+(60 to 80%) 
+ 
+Problem statement 
+satisfying few 
+objectives. 
+(40 to 60%) 
+ 
+Problem statement 
+is not meeting the 
+objectives. 
+(0 to 40%) 
+ 
+ 
+PO1, PO2, 
+PO4, PO6, 
+PO7, PO11 
+ 
+Methodology used 
+(Review 2) 
+Weightage 
+(20%) 
+ 
+Methodology with 
+clearly defined input, 
+expected output and 
+functionality. 
+(80 to 100%) 
+Methodology with 
+clearly defined 
+input, functionality, 
+and satisfactory 
+outcomes. 
+(60 to 80%) 
+Methodology with 
+satisfactory 
+outcomes but 
+functionality not so 
+clearly defined. 
+(40 to 60%) 
+Methodology with 
+no proper 
+specification on 
+input and expected 
+output. 
+(0 to 40%) 
+ 
+ 
+PO1, PO2, 
+PO3, PO4, 
+PO5, PO7, 
+PO11 
+ 
+Implementation 
+(Review 3) 
+Weightage 
+(40%) 
+ 
+All required concepts 
+implemented 
+meeting objectives. 
+(80 to 100%) 
+ 
+Most of concepts 
+implemented 
+meeting objectives. 
+(60 to 80%) 
+ 
+Few concepts 
+implemented as per 
+objectives. 
+(40 to 60%) 
+ 
+No functionality 
+implemented 
+meeting 
+objectives. 
+(0 to 40%) 
+ 
+PO1, PO2, 
+PO3, PO4, 
+PO5, PO7, 
+PO11 
+ 
+Presentation 
+Weightage 
+(20%) 
+ 
+Excellent 
+presentation with 
+result discussion. 
+(80 to 100%) 
+ 
+Good presentation 
+with result 
+discussion. 
+(60 to 80%) 
+ 
+Satisfactory 
+presentation with 
+result discussion. 
+(40 to 60%) 
+ 
+Unsatisfactory 
+presentation with 
+result discussion. 
+(0 to 40%) 
+ 
+ 
+PO10 
+ 
+Documentation 
+(Report 
+Submission) 
+Weightage 
+(10%) 
+ 
+Clearly and 
+effectively 
+documented including 
+descriptions of all 
+concepts. 
+(80 to 100%) 
+ 
+Clearly documented 
+including 
+descriptions of all 
+concepts. 
+(60 to 80%) 
+Basic    
+documentation has 
+been completed 
+including 
+descriptions of all 
+concepts. 
+(40 to 60%) 
+ 
+ 
+No documentation 
+included. 
+(0 to 40%) 
+ 
+ 
+PO10, 
+PO11 
+--- page 40 ---
+40 
+ 
+ 
+ 
+Format 10: 6th Semester Internal Project Marks Allocation  
+ 
+Project Title Supervisor Name Student Roll No. Student Name Total Marks (50) 
+  1.   
+  2.   
+ 
+Format 11: Project Progress Format for 6th Semester (Session) 
+Project Progress Format for 6th Semester (Session: ________)   
+          
+Project ID: ___________________________      
+Title of the Project: ______________________________________________________  
+Supervisor Name: ______________________________________________________   
+Details of Students:         
+          
+S. 
+No 
+Name of 
+Students 
+University 
+Enroll. 
+Number 
+Section Mobile 
+Number Date Supervisor’s 
+Signature 
+Project 
+Coordinator 
+Signature 
+Outcome 
+of Project 
+(4th Sem 
+Achieved/
+Not) 
+Remarks 
+1         
+          
+2         
+3         
+4         
+5         
+  
+1           
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+2           
+3           
+4           
+5           
+ 
+--- page 41 ---
+41 
+ 
+TITLE OF MINI PROJECT REPORT 
+<Hard Binding cover page, Times New Roman, Font Size 20><1.5 line spacing> 
+  
+ 
+A Mini Project Report Submitted 
+< Times New Roman, Font Size 14, Italic> 
+ 
+ 
+in 
+BRANCH NAME 
+< Times New Roman, Font Size 16><1.5 line spacing> 
+ 
+by 
+ 
+NAME OF STUDENT (Roll No.XXXXXX) 
+NAME OF STUDENT (Roll No.XXXXXX) 
+NAME OF STUDENT (Roll No.XXXXXX) 
+NAME OF STUDENT (Roll No.XXXXXX) 
+< Times New Roman, Font Size 14> 
+ 
+ 
+ 
+Under the Supervision of <font size 12> 
+Prof. (Dr.) NAME OF SUPERVISOR 
+Designation, Department 
+< Times New Roman, font size 14> 
+ 
+ 
+ 
+ 
+Department Name 
+School Name 
+NOIDA INSTITUTE OF ENGINEERING AND TECHNOLOGY, 
+GREATER NOIDA 
+(An Autonomous Institute) 
+Affiliated to 
+DR. A.P.J. ABDUL KALAM TECHNICAL UNIVERSITY, LUCKNOW 
+Month, Year 
+< Times New Roman, font size 14> 
+
+--- page 42 ---
+42 
+ 
+                            
+<SPECIMEN 1st page of project report> 
+APPLICATION OF ARTIFICIAL 
+INTELLIGENCE  IN 5G AND IOT 
+APPLICATIONS 
+ 
+ 
+A Mini Project Report Submitted 
+ 
+ 
+In 
+COMPUTER SCIENCE & ENGINEERING 
+DEPARTMENT 
+ 
+By 
+ 
+ABCEDFGH (Roll No. 123456789) 
+XYZABCDEF (Roll No. 987654321) 
+ 
+ 
+ 
+ 
+Under the Supervision of  
+Prof. (Dr.) XXXXXXXXXX 
+Professor, Computer Science & Engineering  
+ 
+ 
+ 
+ 
+ 
+Computer Science & Engineering Department  
+School of Computer Science & Information Technology 
+NOIDA INSTITUTE OF ENGINEERING AND TECHNOLOGY, 
+GREATER NOIDA 
+(An Autonomous Institute) 
+Affiliated to 
+DR. A.P.J. ABDUL KALAM TECHNICAL UNIVERSITY, LUCKNOW 
+May, 2025      
+ 
+
+--- page 43 ---
+ 
+i 
+ 
+DECLARATION 
+<Times New Roman, font size 14> 
+ 
+We hereby declare that the work presented in this report entitled “MINI PROJECT REPORT 
+TITLE”, was carried out by us. We have not submitted the matter embodied in this report for 
+the award of any other degree or diploma of any other University or Institute. We have given 
+due credit to the original authors/sources for all the words, ideas, diagrams, graphics, computer 
+programs, experiments, results, that are not my original contribution. We have used quotation 
+marks to identify verbatim sentences and given credit to the original authors/sources. 
+ We affirm that no portion of our work is plagiarized, and the experiments and results reported 
+in the report are not manipulated. In the event of a complaint of plagiarism and the manipulation 
+of the experiments and results, we shall be fully responsible and answerable. 
+< Times New Roman, font size 12> 
+ 
+Name                 :   
+Roll Number     :  
+(Candidate Signature) 
+ Name                 :   
+Roll Number     :  
+(Candidate Signature)  
+Name                 :   
+Roll Number     :  
+(Candidate Signature)  
+Name                 :   
+Roll Number     :  
+  (Candidate Signature) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+--- page 44 ---
+ 
+ii 
+ 
+CERTIFICATE  
+< Times New Roman, font size 14> 
+ 
+Certified that Name of Student_1 (Roll No_1: xxxxxxxxxxxxx), Name of Student_2 (Roll 
+No_2: xxxxxxxxxxxxx), Name of Student_3 (Roll No_3: xxxxxxxxxxxxx ), and Name of 
+Student_4 (Roll No_4: xxxxxxxxxxxxx) have carried out the research work presented in this 
+Project Report entitled “Title of Mini Project Report” in partial fulfilment of the requirements 
+for the award of the Bachelor of Technology in Compute r Science & Engineering from Dr. 
+A.P.J. Abdul Kalam Technical University, Lucknow, under our supervision. The Project Report 
+embodies results of original work, and studies are carried out  by the students herself/himself. 
+The contents of the Project Report do not form the basis for the award of any other degree to 
+the candidate or to anybody else from this or any other University/Institution.  < Times New 
+Roman, font size 12> 
+ 
+Signature 
+ 
+(Name of Supervisor) 
+ 
+(Designation) 
+CSE 
+NIET Greater Noida 
+ 
+Date:  
+ 
+ 
+                Signature  
+ 
+  (Name of HOD) 
+ 
+(Designation) 
+                 CSE 
+            NIET Greater Noida 
+ 
+                              
+  
+--- page 45 ---
+ 
+iii 
+ 
+ACKNOWLEDGEMENTS  
+<Times New Roman, font size 14> 
+ 
+We would like to express my gratitude towards <Guide name> for their guidance and constant 
+supervision as well as for providing necessary information regarding the project & also for 
+their support in completing the project. 
+Our thanks and appreciations to respected <HOD>, <Dy. HOD>, for their motivation and 
+support throughout. 
+<Times New Roman, font size 12> 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+--- page 46 ---
+ 
+iv 
+ 
+ABSTRACT 
+ 
+<Times New Roman, font size 14> 
+ 
+ 
+<It should be typed single line spacing, in Times New Roman with font size 12 .>   
+ 
+  
+--- page 47 ---
+ 
+v 
+ 
+ 
+TABLE OF CONTENTS 
+                                                                                                                Page No. 
+Declaration                                                                                                    i  
+Certificate                                                                                                       ii 
+Acknowledgements                                                                                       iii                                                                                            
+Abstract                                                                                                          iv  
+Dedication (optional)                                                                                      
+List of Tables                                                                                     vii  
+List of Figures                                                                                          viii 
+List of Abbreviations                   ix                                                                            
+CHAPTER 1: INTRODUCTION                           1-25 
+1.1 BACKGROUND                 1 
+      1.1.1                                                       4 
+      1.1.2           9 
+       1.1.2.1          
+      1.1.2.2             
+      1.1.2.3           
+ 
+1.2 IDENTIFIED ISSUES/RESEARCH GAPS    15 
+1.3 OBJECTIVE AND SCOPE           
+1.4 PROJECT REPORT ORGANIZATION      
+   
+……………… 
+CHAPTER 2: LITERATURE REVIEW                   26-40 
+2.1                                
+2.2            
+      2.2.1           
+2.3            
+ ………………………………….…… 
+CHAPTER 3: REQUIREMENTS AND ANALYSIS 
+ 3.1 Requirements Specification 
+ 3.2 Planning and Scheduling 
+--- page 48 ---
+ 
+vi 
+ 
+ 3.3 Software and Hardware Requirements 
+ 3.4 Preliminary Product Description 
+ 
+CHAPTER 4: PROPOSED METHODOLOGY               41-70 
+           
+ ………………………………….…… 
+CHAPTER 5: RESULTS                           71- 80 
+CHAPTER 6: CONCLUSION AND FUTURE WORK               81-82  
+REFERENCES         120 
+APPENDICES         122 
+PUBLICATIONS                                    123 
+PLAGIARISM REPORT        124 
+CURRICULUM VITAE                   125 
+ 
+ 
+  
+--- page 49 ---
+ 
+vii 
+ 
+LIST OF TABLES 
+ 
+Table No. Table Caption Page No 
+4.1 Output for Tokenization 72 
+5.1 Dataset 48 
+5.2 Comparison of accuracy of DL-based 
+Method with NLP techniques and Used 
+Methods 
+58 
+  
+--- page 50 ---
+ 
+viii 
+ 
+LIST OF FIGURES 
+ 
+Fig No Caption Page No 
+1.1 NLP 13 
+4.1 Block Diagram 58 
+4.2 Text Normalization 60 
+4.3 Example of Lemmatization 61 
+4.4 Example for Word Embedding 63 
+4.5 Recurrent Neural Network 64 
+5.1 Label Values 69 
+5.2 Applying stopwords 69 
+5.3 EDA 70 
+5.4 Applying Multilabel Binarizer 70 
+5.5 Final corpus before training 71 
+5.6 Generating word cloud 71 
+5.7 Count vectorizer 72 
+ 
+  
+--- page 51 ---
+ 
+ix 
+ 
+LIST OF ABBREVIATIONS 
+ 
+Abbreviation Full Form 
+DL Deep learning 
+LDA Latent Dirichlet allocation 
+LSTM Long short-term memory 
+GRU Gated Recurrent Unit 
+NLP Natural language processing 
+TF-IDF Term Frequency-Inverse Document Frequency 
+GloVe Global Vectors 
+CURB Scalable Online Algorithm 
+EANN Event Adversarial Neural Network 
+BiLSTM Bidirectional LSTM 
+CNN Convolutional neural network 
+MLP Multilayer perceptron 
+API Application programming interface 
+  
+NB Naive Bayes 
+CNN Convolution neural network 
+NER Named Entity Recognition 
+KNN K-Nearest Neighbours 
+  
+  
+ 
+--- page 52 ---
+ 
+ 
+ 
+CHAPTER 1 
+<Font size 20> 
+ 
+INTRODUCTION: 
+<Times New Roman, Font size 12> 
+ 
+ 
+1.1 OBJECTIVES: 
+ Write text here…………. 
+< Times New Roman, Font size 12> 
+  
+--- page 53 ---
+  
+  
+ii 
+ 
+REFERENCES  
+<Times New Roman, Font size 12, IEEE Referencing Style> 
+ 
+ [S.No.] Author’s name. Author’s Surname, “Title of article”, Journal Title, Volume number, 
+issue number, page numbers, Year. Available Online: URL 
+ 
+ [1] Robles,T, Alcaria,R., de.Andrés, D.M., de.la.Cruz, M.N., Calero, R..,Iglesias,S., & Lopez, 
+.M, “An IoT based reference architecture for smart water management processes”,  J. Wirel. 
+Mob. Networks Ubiquitous Comput. Dependable Appl, 6(1), 4-23. (2015). 
+[2] Lee,.S.W., Sarp,.S., Jeon, .D.J., & .Kim, .J.H.. “Smart water grid: the future water 
+management platform”. Desalination and Water Treatment, 55(2), 339-346, (2015). 
+--- page 54 ---
+  
+  
+iii 
+ 
+  
+APPENDICES 
+<Times New Roman, Font size 12> 
+(Appendix may include Raw datasets used, Computer Programs, Fundamental 
+Theorems, Charts, Graphs, Audio Video File Links, Any Probability Distribution 
+used, Log Table Used, etc.) 
+ 
+  
+--- page 55 ---
+  
+  
+iv 
+ 
+PUBLICATIONS 
+<Please paste the actual online published paper showing conference / journal 
+name and year of publication as appearing on the conference/ journal website> 
+  
+--- page 56 ---
+  
+  
+v 
+ 
+PLAGIARISM REPORT 
+(1st page only mentioning the plagiarism (%) level) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+--- page 57 ---
+  
+  
+vi 
+ 
+CURRICULUM VITAE  
+<Please write one page latest CV of the student> 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+--- page 58 ---
+  
+  
+vii 
+ 
+CHAPTER 6: FINAL YEAR MINOR & MAJOR 
+PROJECT GUIDELINES (7TH & 8TH SEMESTER) 
+The Final Year Minor and Major Project is a crucial component of the curriculum, allowing 
+students to apply their knowledge to real -world problems, interdisciplinary research, and 
+industry-relevant innovations. The project should demonstrate technical proficiency, problem-
+solving skills, and innovation while aligning with academic and industry standards. 
+ 
+Semester Project Type Marks Allocation 
+7th Sem Minor Project 100 Marks (Internal) 
+8th Sem Major Project 500 Marks (200 Internal + 300 End-Sem) 
+ 
+6.1 Expected Deliverables 
+Students are expected to submit the following deliverables as part of their final year project: 
+1. Project Proposal 
+o Title: Clearly defined project name. 
+o Problem Statement: A brief description of the issue being addressed. 
+o Objectives & Scope: Defined goals and expected outcomes. 
+o Methodology: Technologies, frameworks, and research methods used. 
+2. Mid-Term Report & Presentations 
+o Progress Report: Documenting completed work, challenges, and next steps. 
+o Demo/Prototype Presentation: A functional demo of the project for evaluation. 
+3. Final Report 
+o Detailed Documentation: Including system architecture, implementation 
+details, and testing results. 
+o Technical Paper: Summary of research findings (if applicable). 
+4. Working Prototype / Software / Model 
+o Demonstration of Implementation: Working proof of the proposed solution. 
+o Performance Evaluation: Efficiency, accuracy, and usability metrics. 
+5. Research Paper / Patent Filing (If applicable) 
+o SCI/Scopus Paper Submission: Research output with novelty and contribution. 
+o Patent Drafting & Filing: If the project has potential for innovation. 
+6. Poster & Presentation 
+o Project Poster: Summarizing key aspects for display during evaluation. 
+o Final Presentation: A comprehensive overview for faculty and industry 
+panelists. 
+ 
+6.2 Focus Areas for Minor & Major Projects 
+To ensure innovation and industry relevance, students are encouraged to select projects under 
+the following focus areas: 
+--- page 59 ---
+  
+  
+viii 
+ 
+Focus Area Description Expected Outcome 
+SCI/Scopus Indexed 
+Research Paper 
+Research-driven projects contributing to 
+knowledge advancement 
+Published research paper in a 
+reputed journal/conference 
+Patentable Innovations Novel technological innovations with 
+the potential for patent filing 
+Patent application & filing 
+Smart India Hackathon 
+(SIH) Projects 
+Participation in national-level 
+hackathons & competitions 
+Problem-solving solutions 
+submitted to SIH 
+Startup / Entrepreneurship 
+Projects 
+Business-oriented projects with 
+commercialization potential 
+Business plan, prototype, and 
+startup pitch 
+Industry Collaboration / 
+Sponsored Projects 
+Real-world problems provided by 
+industries for solutions 
+Industry report, working model, 
+and evaluation 
+Interdisciplinary Solutions Projects involving multiple domains like 
+AI, IoT, Blockchain, Healthcare, etc. 
+Innovative cross-disciplinary 
+applications 
+ 
+6.3 Industry Collaboration & Internship-Based Projects 
+Industry collaboration plays a crucial role in bridging the gap between academic learning and 
+real-world applications. This section provides a framework for integrating industry projects 
+into the curriculum, establishing partnerships, and incorporating internship-based final-year 
+projects. 
+6.3.1 How to Integrate Industry Projects 
+Integrating industry projects into the academic curriculum requires careful planning and 
+coordination. The following steps outline the process: 
+1. Identifying Industry Needs & Trends 
+o Engage with Industry Experts through Guest Lectures, Webinars, and Industry 
+Panels. 
+o Identify in-demand technologies such as AI, ML, Blockchain, IoT, Cloud 
+Computing, and DevOps. 
+2. Collaborating with Companies 
+o Establish partnerships with IT firms (TCS, Infosys, Capgemini), startups, and 
+core industries. 
+o Engagement Models: 
+ Sponsored Projects: Companies fund specific research-oriented 
+projects. 
+ Live Projects: Students work on real-time challenges provided by 
+companies. 
+ Internship-Based Projects: Students integrate company work into their 
+Minor/Major projects. 
+3. Mapping Industry Projects to Academic Outcomes 
+--- page 60 ---
+  
+  
+ix 
+ 
+o Ensure alignment with university curriculum requirements, industry standards, 
+and research goals. 
+o Types of Industry Projects: 
+ Product Development: Developing a prototype or software tool. 
+ Research & Analysis: Working on emerging technology trends. 
+ Process Improvement: Enhancing efficiency in industry workflows. 
+ Consulting Projects: Providing data-driven recommendations to 
+companies. 
+4. MOUs & Industry Participation 
+o Establish formal agreements with companies for collaborative research and 
+projects. 
+o Example Collaborations: Infosys Springboard, IBM AI & Cloud Projects, 
+Capgemini Industry Internships. 
+o Industry Involvement: Guest Lectures, Hackathons, and Co-Guidance by 
+experts. 
+ 
+6.4 Internship-Based Final Year Projects 
+Encouraging internship-based final year projects allows students to apply theoretical 
+knowledge in practical settings. 
+Steps for Internship-Based Projects: 
+1. Identifying Internship Opportunities 
+o Students should secure internships in domains aligned with their project 
+interests. 
+o The Training & Placement Cell (T&P) can collaborate with companies to 
+arrange internship slots. 
+o Platforms like LinkedIn and Internshala help students find relevant 
+internships. 
+2. Structuring Internship-Based Projects 
+o Students work on projects during their internship and align them with 
+academic requirements. 
+o Example Internship Projects: 
+ Capgemini: Cloud-Based EHR System for Healthcare. 
+ TCS: Predictive Maintenance Using IoT. 
+ Infosys: AI-Based Chatbots for Customer Service. 
+3. Documentation & Evaluation 
+o Mid-Term Reports & Weekly Logs. 
+o Evaluation by Industry & Faculty Supervisor. 
+o Final Submission with Proof of Internship Work: 
+ Internship Certificate from Company. 
+ Project Outcomes (Product, Research, Patent, etc.). 
+ Industry Guide & Faculty Supervisor Evaluation. 
+ 
+--- page 61 ---
+  
+  
+x 
+ 
+6.6 Key Takeaways 
+ Industry projects enhance employability by providing real-world exposure. 
+ MOUs ensure long-term collaboration between academia & industry. 
+ Internship-based projects bridge the gap between learning and industry expectations. 
+ Evaluation should include inputs from both industry guides & faculty supervisors. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+--- page 62 ---
+  
+  
+xi 
+ 
+SEMESTER (VII) 
+6.7   B.Tech Project – 7th Semester Schedule & Evaluation 
+7th-Semester Presentation Schedule 
+Presentation Goals Schedule 
+1st Problem Statement (Synopsis) As mentioned in 4.13 
+2nd Literature Review As mentioned in 4.13 
+3rd Methodology used and Implementation As mentioned in 4.13 
+Note: If the department reschedules presentations, permission must be obtained from 
+the Director (Academic). 
+ 
+7th-Semester Evaluation Procedure (100 Marks) 
+1st, 2nd and 3rd presentation will be scheduled to monitor the progress of project work.  
+Evaluation of internal marks will be done that is based upon the student’s presentations 
+and feedbacks from the supervisor, Departmental Project Coordinator and Evaluation  
+Committee (PCEC) and performance in 4th and 6th sem. Evaluation of internal marks i s 
+based on criteria defined in Format-12.  
+ 
+ 
+7th –Semester Internal Project Marks Allocation 
+Subject Code Subject L T P PS Marks Total Marks 
+BCSE0759 Minor 
+Project 
+0 0 4 100 100 
+ 
+ 
+ 
+ 
+--- page 63 ---
+  
+  
+xii 
+ 
+Format 12: 7th -Semester Evaluation Criteria (100-Marks) 
+ 
+Evaluation 
+Criteria 
+Problem 
+Statement 
+(Synopsis) 
+(Review 1) 
+Literature 
+Review  
+(Review 2) 
+Methodology 
+used and 
+Implementation  
+(Review 3) 
+Presentation Documentation  Teamwork 
+and Ethics 
+Marks 10 20 35 15 10 10 
+Total  
+Marks 
+100 
+7th-Semester Internal Evaluation 
+Assessment 
+Components 
+Excellent (S) Good (A) Satisfactory 
+(B) 
+Unsatisfactory 
+(C) 
+POs 
+Mapped 
+ 
+Problem Statement 
+(Synopsis) 
+(Review 1) 
+Weightage 
+(10%) 
+Clearly defined 
+problem statement 
+meeting all the 
+objectives (SDG) 
+of the mini project. 
+(81 to 100%) 
+Clearly defined 
+problem statement 
+meeting most of the 
+objectives (SDG). 
+(61 to 80%) 
+Problem statement 
+satisfying few 
+objectives 
+(SDG). 
+(41 to 60%) 
+ 
+Problem statement 
+is not meeting the 
+objectives (SDG). 
+(0 to 40%) 
+ 
+ 
+PO1, PO2, 
+PO4, PO6, 
+PO7, PO11 
+Literature Review 
+(Review 2) 
+Weightage 
+(20%) 
+Latest paper in 
+relevance to the 
+selected topic & 
+identifying potential 
+gaps in knowledge 
+(81 to 100%) 
+Outlining important 
+research trends and 
+adequate Literature 
+Review 
+(61 to 80%) 
+ 
+Adequate Literature 
+Review 
+(41 to 60%) 
+ 
+Inadequate 
+Literature 
+Review (0 to 
+40%) 
+ 
+ 
+PO2 
+ 
+ 
+ 
+Methodology used 
+and Implementation 
+(Review 3) 
+Weightage 
+(35%) 
+ 
+Methodology with 
+clearly defined input, 
+expected output with 
+consideration of 
+SDG, Cost 
+effectiveness and 
+functionality. All 
+required concepts 
+implemented 
+meeting objectives. 
+(81 to 100%) 
+Methodology with 
+clearly defined 
+input, functionality, 
+and satisfactory 
+outcomes with 
+limited 
+consideration of 
+SDG, Cost 
+effectiveness. Most 
+of concepts 
+implemented 
+meeting objectives. 
+(61 to 80%) 
+Methodology with 
+satisfactory 
+outcomes but 
+functionality not so 
+clearly defined with 
+no consideration of 
+SDG, Cost 
+effectiveness. 
+Few concepts 
+implemented as per 
+objectives. 
+(41 to 60%) 
+ 
+ 
+Methodology with 
+no proper 
+specification on 
+input and expected 
+output. 
+No functionality 
+implemented 
+meeting 
+objectives. 
+(0 to 40%) 
+ 
+ 
+ 
+ 
+PO1, PO2, 
+PO3, PO4, 
+PO5, PO7, 
+PO11 
+Presentation 
+Weightage 
+(15%) 
+Excellent 
+presentation with 
+result discussion. 
+(81 to 100%) 
+Good presentation 
+with result 
+discussion. 
+(61 to 80%) 
+Satisfactory 
+presentation with 
+result discussion. 
+(41 to 60%) 
+Unsatisfactory 
+presentation with 
+result discussion. 
+(0 to 40%) 
+ 
+PO10 
+--- page 64 ---
+  
+  
+xiii 
+ 
+ 
+Documentation 
+(Report 
+Submission) 
+Weightage 
+(10%) 
+ 
+Clearly and 
+effectively 
+documented including 
+descriptions of all 
+concepts. 
+(81 to 100%) 
+ 
+Clearly documented 
+including 
+descriptions of all 
+concepts 
+(61 to 80%) 
+Basic    
+documentation has 
+been completed 
+including 
+descriptions of all 
+concepts. 
+(41 to 60%) 
+ 
+ 
+No documentation 
+included. 
+(0 to 40%) 
+ 
+ 
+ 
+PO10, 
+PO11 
+Teamwork and 
+Ethics 
+Weightage 
+(10%) 
+Excellent 
+coordination, 
+responsibility sharing 
+(81 to 100%) 
+Mostly collaborative 
+(61 to 80%) 
+Some team 
+imbalance 
+(41 to 60%) 
+Poor teamwork or 
+ethics violation 
+(0 to 40%) 
+PO8, PO9 
+ 
+Format 13: 7th Semester Internal Project Marks Allocation  
+ 
+Project Title Supervisor Name Student Roll No. Student Name Total Marks (50) 
+  1.   
+  2.   
+Format 14: Project Progress Format for 7th Semester (Session) 
+Project Progress Format for 7th Semester (Session: ________) 
+Project ID: ___________________________ 
+Title of the Project: ______________________________________________________ 
+Supervisor Name: __________________________________________________   
+Details of Students:         
+          
+S. 
+No 
+Name of 
+Students 
+University 
+Enroll. 
+Number 
+Section Mobile 
+Number 
+Date Supervis
+or’s 
+Signatur
+e 
+Project 
+Coordinat
+or 
+Signature 
+Outcome of 
+Project (4th 
+Sem 
+Achieved/N
+ot) 
+Remar
+ks 
+1                   
+2         
+3         
+4         
+5         
+  
+ 
+ 
+--- page 65 ---
+  
+  
+xiv 
+ 
+SEMESTER (VIII) 
+6.8   B.Tech Project – 8th Semester Schedule & Evaluation 
+(Major Project) 
+8th-Semester Presentation Schedule 
+Presentation Goals Schedule 
+1st Problem Statement (Synopsis) As mentioned in 4.13 
+2nd Literature Review As mentioned in 4.13 
+3rd Methodology used and Implementation As mentioned in 4.13 
+Note: If the department reschedules presentations, permission must be obtained from 
+the Director (Academic). 
+ 
+8th-Semester Evaluation Procedure (100 Marks) 
+1st, 2nd and 3rd presentation will be scheduled to evaluate the project status for final outcome 
+and to verify the publication or patent filing respectively. Evaluation of internal marks will 
+be done that is based upon the student’s presentations and feedbacks from the supervisor, 
+Departmental Project Comm ittee and performance in 4th and 5th sem. Evaluation of 
+internal marks is based on criteria defined in Format-15. 
+ 
+ 
+8th –Semester Internal Project Marks Allocation 
+Subject 
+Code 
+Subject L T P PS Marks PE Marks Total 
+Marks 
+ACSE0859/ 
+ACSE0858 
+Major 
+Project/ 
+Industrial 
+Visit 
+0 0 20 200 300 500 
+ 
+--- page 66 ---
+  
+  
+xv 
+ 
+Format 15: 8th -Semester Evaluation Criteria (200-Marks) 
+ 
+Evaluation 
+Criteria 
+Implementation) 
+(Review 1) 
+Result 
+Analysis and 
+Outcomes 
+(Review 2) 
+Presentation 
+Weightage 
+(Review 3) 
+Presentation Documentation  
+ 
+ 
+ 
+ 
+Research Paper 
+Publications/Patent 
+Filling 
+ 
+Teamwork 
+and Ethics 
+Marks 20 40 30 30 30 30 20 
+Total  
+Marks 
+ 200 
+8th-Semester Internal Evaluation 
+Assessment 
+Components 
+Excellent (S) Good (A) Satisfactory 
+(B) 
+Unsatisfactory 
+(C) 
+POs 
+Mapped 
+Implementation 
+(Review 1) 
+Weightage 
+(10%) 
+All required concepts 
+implemented 
+meeting objectives. 
+(81 to 100%) 
+Most of concepts 
+implemented 
+meeting objectives. 
+(61 to 80%) 
+Few concepts 
+implemented as per 
+objectives. 
+(41 to 60%) 
+No functionality 
+implemented 
+meeting 
+objectives. 
+(0 to 40%) 
+PO1, PO2, 
+PO3, PO4, 
+PO5, PO7, 
+PO11 
+Result Analysis and 
+Outcomes 
+(Review 2) 
+Weightage 
+(20%) 
+Results are well-
+analyzed using 
+appropriate tools, 
+clearly linked to 
+project objectives. 
+Outcomes support 
+SDGs or societal 
+impact. Includes 
+clear validation (e.g., 
+simulation vs. 
+experimental). 
+(81 to 100%) 
+Results are analyzed 
+and partially 
+validated. Most 
+objectives are met. 
+Outcomes are 
+relevant with basic 
+interpretation and 
+limited SDG 
+alignment.  
+(61 to 80%) 
+Basic results with 
+limited 
+interpretation. Few 
+objectives met. 
+Minimal analysis or 
+validation. 
+Outcomes lack 
+clarity and SDG 
+alignment. 
+(41 to 60%) 
+Results are 
+unclear or 
+missing. No 
+analysis or 
+validation. 
+Objectives not 
+achieved or 
+addressed. 
+(0 to 40%) 
+PO1, PO2, 
+PO3, PO4, 
+PO5, PO7, 
+PO11 
+Presentation 
+Weightage 
+(15%) 
+Excellent 
+presentation with 
+result discussion. 
+(81 to 100%) 
+Good presentation 
+with result 
+discussion. 
+(61 to 80%) 
+Satisfactory 
+presentation with 
+result discussion. 
+(41 to 60%) 
+Unsatisfactory 
+presentation with 
+result discussion. 
+(0 to 40%) 
+PO10 
+Documentation 
+(Report 
+Submission) 
+Weightage 
+(15%) 
+ 
+Clearly and 
+effectively 
+documented including 
+descriptions of all 
+concepts. 
+(81 to 100%) 
+ 
+Clearly documented 
+including 
+descriptions of all 
+concepts 
+(61 to 80%) 
+Basic    
+documentation has 
+been completed 
+including 
+descriptions of all 
+concepts. 
+(41 to 60%) 
+ 
+ 
+No documentation 
+included. 
+(0 to 40%) 
+PO10, 
+PO11 
+--- page 67 ---
+  
+  
+xvi 
+ 
+Research Paper 
+Publications/Patent 
+Filling 
+Weightage 
+(15%) 
+SCI/Scopus/Utility 
+Patent filled  
+(81 to 100%) 
+Peer 
+reviewed/NIE
+T 
+journal/Design 
+Patent filled 
+(61 to 80%) 
+International 
+/National 
+Conference/ Patent 
+under drafting 
+(41 to 60%) 
+No 
+publication/patent 
+(0 to 40%) 
+PO1, PO2, 
+PO3, PO4, 
+PO5, PO7, 
+PO10, 
+PO11 
+Teamwork and 
+Ethics 
+Weightage 
+(10%) 
+Excellent 
+coordination, 
+responsibility sharing 
+(81 to 100%) 
+Mostly collaborative 
+(61 to 80%) 
+Some team 
+imbalance 
+(41 to 60%) 
+Poor teamwork or 
+ethics violation 
+(0 to 40%) 
+PO8, PO9 
+ 
+Format 16: 8th Semester Internal Project Marks Allocation  
+ 
+Project Title Supervisor Name Student Roll No. Student Name Total Marks (200) 
+  1.   
+  2.   
+ 
+Format 17: Project Progress Format for 8h Semester (Session) 
+Project Progress Format for 8th Semester (Session: ________)   
+          
+Project ID: ___________________________      
+Title of the Project: ______________________________________________________  
+Supervisor Name: ______________________________________________________   
+Details of Students:         
+          
+S. 
+No 
+Name of 
+Students 
+University 
+Enroll. 
+Number 
+Section Mobile 
+Number Date Supervisor’s 
+Signature 
+Project 
+Coordinator 
+Signature 
+Outcome 
+of Project 
+(8th Sem 
+Achieved/
+Not) 
+Remarks 
+1         
+          
+2         
+3         
+4         
+5         
+  
+1             
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+2           
+3           
+4           
+5           
+--- page 68 ---
+  
+  
+xvii 
+ 
+6.9   B.Tech Project – 8th Semester Schedule & Evaluation 
+(Internship) 
+8th-Semester Presentation Schedule 
+The documents to be submitted are 
+1. Internship synopsis (refer A) 
+2. Internship report (refer B) 
+3. Evaluation Performa from Industry (refer C.1) 
+4. Student’s feedback form of internship (refer D) 
+ 
+6.9.1 INTERNSHIP SYNOPSIS 
+This agreement is written by the student in consultation with the faculty mentor 
+and industrial supervisor. It shall serve to clarify the educational purpose of the 
+internship and to ensure an understanding of the total learning experience among 
+the principal parties involved. 
+ 
+PART I: Contact Information 
+Student Name  
+Roll No.  
+Email ID  Contact No.  
+Institute Name  
+Faculty Mentor Name  
+Designation  
+Email ID  Contact No.  
+Postal Address  
+Industry Supervisor Name  
+Designation  
+Email ID  Contact No.  
+Industry Sector  
+Organisation Name  
+Postal Address  
+PART II: Internship Objectives/Learning  Activities 
+What do you intend to learn, acquire and clarify through this internship? Try to use concrete, 
+measurable terms in listing your learning objectives under each of the following categories. 
+Knowledge and 
+Understanding 
+ Skills  
+Learning Activities How will your internship activities enable you to acquire the 
+knowledge/understanding,and skills you listed above ? 
+On the Job Activities 
+Describe how your internship activities will enable you to meet your 
+learning objectives. Include projects, research writing, conversations 
+etc. which you will do while working. 
+Teaching/Mentoring 
+Activities 
+How your technical knowledge can be applied at the site of the 
+Internship? How you cancreate value through mentoring/help people 
+learn new things. 
+--- page 69 ---
+  
+  
+xviii 
+ 
+Off the Job 
+List reading, writing, contact with faculty supervisor, field trips, 
+observations, etc., youwill make and carry out which will help you meet 
+your learning objectives. 
+ 
+PART III: Expected Field of Internship (Prepare after consultation with Industry) 
+Describe in brief the Project Title or the expected topic related to which internship will be offered 
+ 
+6.9.2 INTERNSHIP REPORT 
+ 
+After completion of Internship, the student should prepare a comprehensive report to indicate 
+what he has observed and learnt in the training period. The format of the internship report 
+is given below: 
+ 
+  
+--- page 70 ---
+  
+  
+xix 
+ 
+ 
+INTERNSHIP REPORT  
+<Hard Binding cover page, Times New Roman, Font Size 20><1.5 line spacing> 
+ 
+A Report Submitted 
+In Partial Fulfillment  
+for award of Bachelor of Technology 
+< Times New Roman, Font Size 14, Italic> 
+ 
+In 
+BRANCH NAME 
+< Times New Roman, Font Size 16><1.5 line spacing> 
+ 
+By 
+ 
+NAME OF STUDENT (Roll No.XXXXXX) 
+< Times New Roman, Font Size 14> 
+ 
+ 
+Under the Supervision of <font size 12> 
+Industrial Supervisor 
+NAME OF INDUSTRIAL SUPERVISOR 
+Designation 
+Organization 
+& 
+Institutional Supervisor 
+NAME OF MENTOR 
+Designation, Department 
+< Times New Roman, font size 14> 
+ 
+ 
+ 
+ 
+Department Name 
+School Name 
+NOIDA INSTITUTE OF ENGINEERING AND TECHNOLOGY, 
+GREATER NOIDA 
+(An Autonomous Institute) 
+Affiliated to 
+DR. A.P.J. ABDUL KALAM TECHNICAL UNIVERSITY, LUCKNOW 
+Month, Year 
+< Times New Roman, font size 14> 
+
+--- page 71 ---
+  
+  
+xx 
+ 
+ 
+ 
+<SPECIMEN 1st page of internship report> 
+INTERNSHIP REPORT 
+ 
+A Report Submitted 
+In Partial Fulfillment  
+for award of Bachelor of Technology 
+ 
+In 
+BRANCH NAME 
+ 
+By 
+ 
+NAME OF STUDENT (Roll No. 123456789) 
+ 
+ 
+Under the Supervision of  
+NAME OF INDUSTRIAL SUPERVISOR 
+Designation 
+Organization  
+ 
+and 
+NAME OF MENTOR 
+Designation, Department 
+ 
+ 
+ 
+ 
+Computer Science & Engineering Department  
+School of Computer Science & Engineering and Information Technology 
+NOIDA INSTITUTE OF ENGINEERING AND TECHNOLOGY, 
+GREATER NOIDA 
+(An Autonomous Institute) 
+Affiliated to 
+DR. A.P.J. ABDUL KALAM TECHNICAL UNIVERSITY, LUCKNOW 
+Month, Year 
+ 
+
+--- page 72 ---
+  Name of the Department 
+   
+i 
+ 
+ 
+DECLARATION 
+<Times New Roman, font size 14> 
+ 
+I hereby declare that the work presented in this report was carried out by me. I have not 
+submitted the matter embodied in this report for the award of any other degree or diploma of 
+any other University or Institute.  
+< Times New Roman, font size 12> 
+ 
+ 
+ 
+Name                 : 
+Roll Number     : 
+(Candidate Signature) 
+ 
+ 
+ 
+  
+--- page 73 ---
+  Name of the Department 
+   
+ii 
+ 
+ 
+ 
+CERTIFICATE FROM THE INSTITUTE 
+< Times New Roman, font size 14> 
+ 
+Certified that Name of student(Roll No: xxxxxxxxxxxxx), has carried out the industrial work 
+presented in this Internship  Report at < Organization name> in partial fulfillment of the 
+requirements for the award of Bachelor of Technology , department name  from Dr. APJ 
+Abdul Kalam Technical University, Lucknowunder our supervision.  
+< Times New Roman, font size 12> 
+ 
+ 
+Signature 
+ 
+(Name of Institutional Supervisor) 
+ 
+(Designation) 
+(Department) 
+NIET Greater Noida 
+ 
+Date:  
+ 
+ 
+ 
+                Signature  
+ 
+ (Name of HOD) 
+ 
+(Designation) 
+(Department) 
+            NIET Greater Noida 
+ 
+ 
+  
+--- page 74 ---
+  Name of the Department 
+   
+iii 
+ 
+ 
+<Industry certificate to be pasted here> 
+  
+--- page 75 ---
+  Name of the Department 
+   
+iv 
+ 
+ 
+ 
+ 
+ACKNOWLEDGEMENT  
+<Times New Roman, font size 14> 
+ 
+I would like to express my gratitude towards <Industrial Supervisor name> and <Institutional 
+Supervisor name> for their guidance, support and constant supervision as well as for providing 
+necessary information during my internship. 
+My thanks and appreciations to respected HOD, Dy. HOD, for their motivation and support 
+throughout. 
+<Times New Roman, font size 12> 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+--- page 76 ---
+  Name of the Department 
+   
+v 
+ 
+ABSTRACT 
+<Times New Roman, font size 14> 
+ 
+ 
+<It should be typed single line spacing, in Times New Roman with font size 12 .> 
+--- page 77 ---
+  Name of the Department 
+   
+1 
+ 
+ 
+ 
+TABLE OF CONTENTS 
+                                                                                                                Page No. 
+Declaration                                                                                                    i  
+Certificate from the institute                                                                          ii 
+Certificate from the industry                                                                          iii 
+Acknowledgement                                                                                          iv                                                                                           
+Abstract                                                                                                          v  
+CHAPTER 1: INTRODUCTION       1-25 
+1.1 ORGANIZATION OVERVIEW                1 
+      1.1.1          4 
+      1.1.2           9 
+ 1.1.2.1          
+ 1.1.2.2          
+ 1.1.2.3          
+ 
+1.2 OBJECTIVE AND SCOPE       
+       
+……………… 
+CHAPTER 2: INTERNSHIP EXPERIENCE             26-45 
+ 2.1 PROJECT WORKED ON 
+2.2 TOOLS AND TECHNOLOGY USED 
+2.3 ROLES AND RESPONSIBILITIES OF THE INTERN 
+2.4 DETAILS OF WORK DONE 
+2.5 SKILLS LEARNT 
+  
+CHAPTER 3: CONCLUSION AND FUTURE WORK     46-47  
+REFERENCES          48 
+APPENDICES         49 
+PUBLICATIONS (optional)       50 
+CURRICULUM VITAE       
+--- page 78 ---
+  Name of the Department 
+   
+2 
+ 
+ 
+CHAPTER 1 
+<Font size 20> 
+ 
+INTRODUCTION: 
+<Times New Roman, Font size 12> 
+ 
+ 
+1.2 ORGANIZATION OVERVIEW 
+ Write text here…………. 
+< Times New Roman, Font size 12> 
+  
+--- page 79 ---
+  Name of the Department 
+   
+3 
+ 
+REFERENCES  
+<Times New Roman, Font size 12, IEEE Referencing Style> 
+ 
+ [S.No.] Author’s name. Author’s Surname, “Title of article”, Journal Title, Volume number, issue number, 
+page numbers, Year. Available Online: URL 
+ 
+ [1] Robles,T, Alcaria,R., de.Andrés, D.M., de.la.Cruz, M.N., Calero, R..,Iglesias,S., & Lopez, .M, “An IoT 
+based reference architecture for smart water management processes”, J. Wirel. Mob. Networks Ubiquitous 
+Comput. Dependable Appl, 6(1), 4-23. (2015). 
+[2] Lee,.S.W., Sarp,.S., Jeo n, .D.J., & .Kim, .J.H.. “Smart water grid: the future water management 
+platform”. Desalination and Water Treatment, 55(2), 339-346, (2015). 
+--- page 80 ---
+  Name of the Department 
+   
+4 
+ 
+  
+APPENDICES 
+<Times New Roman, Font size 12> 
+(Appendix may include Raw datasets used, Computer Programs, Fundamental Theorems, Charts, 
+Graphs, Audio Video File Links, Any Probability Distribution used, Log Table Used, etc.) 
+ 
+  
+--- page 81 ---
+  Name of the Department 
+   
+5 
+ 
+PUBLICATIONS (optional) 
+<Please paste the actual online published paper showing conference / journal name and year 
+of publication as appearing on the conference/ journal website> 
+  
+--- page 82 ---
+  Name of the Department 
+   
+6 
+ 
+ 
+CURRICULUM VITAE  
+<Please write one page latest CV of the student> 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+--- page 83 ---
+  Name of the Department 
+   
+7 
+ 
+C. EVALUATION 
+C.1 EVALUATION OF INTERN BY INDUSTRY SUPERVISOR 
+Industry supervisor will evaluate overall performance of intern on a scale of 1-10 where 1 indicates 
+Unsatisfactory and 10 indicates Excellent Performance and any value in between 1 to 10 holds meaning 
+accordingly. 
+ 
+EVALUATION PERFORMA FROM INDUSTRY 
+Student Name  Roll No.  
+Institute Name  
+Internship Project Title  
+Industry Supervisor Name  Organization 
+Name 
+ 
+Internship From (Start Date)  Internship To 
+(End Date) 
+ 
+Parameters Marks Obtained (Out of 10) 
+Behaviors ….. 
+Performs in a dependable manner ….. 
+Cooperates with co-workers and supervisors ….. 
+Shows interest in work ….. 
+Learns quickly ….. 
+Shows initiative ….. 
+Produces high quality work ….. 
+Accepts responsibility ….. 
+Accepts criticism ….. 
+Demonstrates organizational skills ….. 
+Uses technical knowledge and expertise …… 
+Shows good judgment ….. 
+Demonstrates creativity/originality ….. 
+Analyzes problems effectively …… 
+Is self-reliant ….. 
+Communicates well ….. 
+Writes effectively ….. 
+Has a professional attitude ….. 
+Gives a professional appearance ….. 
+Is punctual ….. 
+Uses time effectively ….. 
+Overall Marks Obtained (Average of marks entered for above 
+parameters) 
+9 (e.g.) 
+Industry Supervisor Name  Signature  
+Signature of Industry Supervisor  
+--- page 84 ---
+  Name of the Department 
+   
+8 
+ 
+The performance report of the student must be forwarded to the Faculty Mentor of the student on completion  
+Of training in sealed envelope or to through email to Faculty Mentor. Performance Report should preferably  
+be printed with Organization Header. 
+ 
+ 
+PERFORMANCE REPORT OF STUDENT 
+Name of Student  
+Total Hours Devoted for Internship 90 
+Marks Obtained (Out of 10) 9 (same as Overall Marks Obtained in section 9.6) 
+Date  Place  
+Industry Supervisor Name  Signature  
+  
+--- page 85 ---
+  Name of the Department 
+   
+9 
+ 
+C.2 EVALUATION OF STUDENT AT THE INSTITUTE 
+ 
+Evaluation will be based on presentation / Viva. The student will give a seminar based on his training report, 
+before an expert committee constituted by the concerned department as per norms of the institute. The 
+evaluation will be based on the following criteria: 
+ 
+ 
+Performance 
+Indicator 
+Poor Fair Good Excellent PO’s 
+ 
+ 
+ 
+Relevance of 
+Internship (10%) 
+ 
+No significant 
+impact on 
+individual's 
+career 
+development. 
+(0 to 40%) 
+ 
+Fair learning 
+experience 
+with limited 
+impact on 
+individual's 
+career 
+development 
+(40 to 60%) 
+ 
+valuable learning 
+experience with 
+considerable impact on 
+individual's career 
+development. (60 to 
+80%) 
+ 
+valuable learning 
+experience that can 
+significantly impact 
+on individual's 
+career development. 
+(80 to 100%) 
+ 
+ 
+ 
+PO1,PO2, 
+PO4,PO6,PO 
+7, PO11 
+ 
+Timeline of 
+review & 
+duration(10%) 
+Not followed the 
+schedule and 
+duration  
+(0 to 40%) 
+Irregular in 
+following 
+schedule and 
+duration (40 
+to 
+60%) 
+Minor deviation from 
+the Schedule and 
+completed the required 
+duration (60 to 80%) 
+Adhere to the 
+provided Schedule 
+and completed the 
+required duration 
+(80 to 100%) 
+ 
+ 
+PO8, PO9, 
+PO11 
+ 
+ 
+ 
+Learning 
+experience (30%) 
+ 
+ 
+Limited learning 
+experience 
+(0 to 40%) 
+ 
+ 
+Satisfactory 
+learning 
+experience 
+(40 to 60%) 
+Good learning 
+experience with ability 
+to apply latest 
+Technology and tools 
+(60 to 80%) 
+Effective learning 
+experience with 
+ability to apply 
+latest Technology 
+and tools for real 
+time problems(80 
+to 100%) 
+ 
+PO1, PO2, 
+PO3, PO4, 
+PO5,PO7, 
+PO11 
+ 
+ 
+ 
+Proper 
+documentation 
+work (30%) 
+ 
+Poor 
+Documentation 
+which includes 
+Internship 
+Report and 
+Weekly Diary (0 
+to 40%) 
+Average 
+documentatio
+n in which 
+includes 
+Internship 
+Report and 
+Weekly Diary 
+(40 to 
+60%) 
+ 
+ 
+Good Documentation 
+which includes 
+Internship Report and 
+Weekly Diary (60 to 
+80%) 
+ 
+ 
+Excellent 
+Documentation 
+which includes 
+Internship Report 
+and Weekly Diary 
+(80 to 100%) 
+ 
+ 
+ 
+ 
+PO10, PO11 
+--- page 86 ---
+  Name of the Department 
+   
+10 
+ 
+ 
+ 
+ 
+Presenting skills 
+(20%) 
+ 
+ 
+ 
+Poor Skills  
+(0 to 40%) 
+ 
+Less 
+confidence, 
+vocabulary 
+need to be 
+improved (40 
+to 60%) 
+ 
+Good confidence, but 
+lack of communication 
+skills (60 to 80%) 
+ 
+ 
+Excellent 
+communication 
+skills (80 to 100%) 
+ 
+ 
+ 
+PO10 
+ 
+ 
+  
+--- page 87 ---
+  Name of the Department 
+   
+11 
+ 
+D. STUDENT FEEDBACK OF INTERNSHIP 
+(TO BE FILLED BYSTUDENT AFTER INTERNSHIP COMPLETION) 
+STUDENT FEEDBACK FORM 
+Student Name  Roll No.  
+Institute Name  
+Faculty Mentor Name  Faculty’s Designation  
+Internship Project Title  
+Industry Supervisor Name  Supervisor’s Designation  
+Organisation Name    
+Internship From (Start Date)  Internship To (End Date)  
+Give a brief description of Internship Work 
+ 
+Was your internship experience relatedto 
+your major area of study 
+Yes, to a large 
+degree 
+Yes, to a slight degree Not related at all 
+This experience has: Strongly Agree Agree No Opinion Disagree Strongly 
+Disagree 
+Given me the opportunity to explore a 
+career field 
+     
+Allowed me to apply classroom theory to 
+practice 
+     
+Helped me develop my decision-making 
+and problem-solving skills 
+     
+Expanded my knowledge about the work 
+world prior to permanent employment 
+     
+Helped me develop my written and oral 
+communication skills 
+     
+Provided a chance to use leadership skills 
+(influence others, develop ideas with 
+others, stimulate decision-making 
+and action) 
+     
+Expanded my sensitivity to the ethical      
+implications of the work involved      
+Made it possible for me 
+confident in new situations 
+to be more      
+Given me a chance to 
+interpersonal skills 
+improve my      
+Helped me learn to handle responsibility 
+and use my time wisely 
+     
+--- page 88 ---
+ 
+ 
+ 
+Helped me discover new aspects of 
+myself that I didn’t know existed before 
+     
+Helped me develop new interests 
+and abilities 
+     
+Helped me clarify my career goals      
+Provided me with contacts which 
+may lead to future employment 
+     
+Allowed me to acquire information and/ 
+or use equipment not available at my 
+Institute 
+     
+In the Institute internship program, faculty members are expected to be mentors for students. Do you feel that 
+your 
+faculty coordinator served such a function? Why or why not? 
+ 
+How well were you able to accomplish the initial goals, tasks and new skills that were set down in your learning 
+contract? In what ways were you able to take a new direction or expand beyond your contract? Why 
+were some goals not accomplished adequately? 
+ 
+In what areas did you most develop and improve? 
+ 
+What has been the most significant accomplishment or satisfying moment of your internship? 
+ 
+What did you dislike about the internship? 
+ 
+Considering your overall experience, how would you rate this internship? (Tick One) 
+Satisfactory Good Excellent 
+Give suggestions as to how your internship experience could have been improved. 
+ 
+Student Signature  Date  
+ 
+ 
+ 
+--- page 89 ---
+ 
+ 
+ 
+ 
+CHAPTER 7: PROJECT EV ALUATION & 
+GRADING CRITERIA 
+The evaluation process ensures that student projects are assessed based on technical depth, 
+innovation, execution quality, and presentation skills. The grading is divided into Internal 
+(50% weightage) and External (50% weightage) evaluation, considering multiple 
+parameters to ensure a fair and structured assessment. 
+ 
+7.1 Internal Evaluation (50% Weightage) 
+The internal evaluation is conducted by the Project Supervisor (Faculty Guide) and other 
+faculty members. It is an ongoing process that includes regular monitoring and assessment 
+based on the following criteria: 
+Component Weightage 
+(%) 
+Description 
+Attendance & 
+Participation 
+10% Regularity in project work, active participation in 
+discussions, and adherence to Deadline. 
+Milestone 
+Completion 
+15% Timely completion of project phases (ideation, 
+planning, development, testing, documentation). 
+Progress 
+Presentations 
+10% Quality and depth of mid-term reviews, including 
+technical content and presentation skills. 
+Project Supervisor’s 
+Assessment 
+15% Overall effort, commitment, teamwork, problem-
+solving skills, and adherence to faculty feedback. 
+Minimum Internal Marks Requirement: Students must secure at least 50% of internal 
+marks to be eligible for external evaluation. 
+ 
+7.2 End Semester Evaluation (50% Weightage) 
+The external evaluation is conducted by an evaluation panel, which includes faculty members, 
+industry experts, and domain specialists. The assessment is based on the final project 
+demonstration, report, and presentation. 
+Component Weightage 
+(%) 
+Description 
+Innovation & Novelty 10% Originality, uniqueness, and research 
+contribution. 
+Technical Complexity 10% Depth of algorithms, use of advanced 
+technologies, and execution. 
+Functionality & 
+Working Model 
+10% Successfully implemented features, 
+performance, and accuracy. 
+--- page 90 ---
+ 
+ 
+ 
+ 
+Final Presentation 10% Clarity, confidence, communication skills, and 
+ability to answer questions. 
+Project Report & 
+Documentation 
+10% Well-structured documentation, proper 
+citations, and technical explanations. 
+ Note: 
+✔️ Industry experts may assess industry relevance and real-world application. 
+✔️ Projects with SCI/Scopus research papers, patents, startup potential, or SIH-level 
+participation may receive bonus marks. 
+ 
+7.3 Mini Project, Minor Project and Evaluation Criteria 
+The evaluation process differs for Mini and Minor projects due to variations in scope, 
+duration, and complexity. 
+Criteria Mini Project (Semester 4/6) Minor Project/ Major Project 
+(Semester 7/8) 
+Scope & Complexity Limited scope, smaller 
+implementation 
+High complexity, real-world 
+application 
+Expected 
+Deliverables 
+Basic working model or 
+prototype 
+Research contribution, full-
+fledged system 
+Evaluation 
+Weightage 
+50% Internal, 50% External 50% Internal, 50% External 
+Presentation 
+Requirements 
+3 Presentations (Synopsis & 
+Final) 
+3 and 2 Presentations (Synopsis, 
+Progress, Final) 
+Outcome Focus Concept validation, 
+implementation practice 
+Research paper, patent, startup, 
+industry project 
+Minor/ Major  projects require a more in -depth evaluation focusing on interdisciplinary 
+integration, scalability, and societal impact. 
+ 
+7.4 Key Takeaways 
+✔️ Evaluation is comprehensive and considers multiple dimensions (technical, 
+documentation, presentation). 
+✔️ Innovation & real-world relevance receive extra credit. 
+✔️ Industry collaborations, patents, or research papers significantly enhance final grades. 
+✔️ Structured rubrics ensure fair assessment. 
+✔️ Mini and Minor projects have different expectations. 
+ 
+ 
+--- page 91 ---
+ 
+ 
+ 
+ 
+CHAPTER 8: INTELLECTUAL 
+PROPERTY RIGHTS (IPR) & ETHICAL 
+GUIDELINES 
+Learning Outcomes 
+By the end of this chapter, students will be able to: 
+1. Understand the importance of Intellectual Property Rights (IPR) in safeguarding 
+innovations. 
+2. Differentiate between patents, copyrights, and research publications. 
+3. Recognize the impact of plagiarism and ethical violations in academic and research 
+settings. 
+4. Follow best practices for ethical research and academic integrity. 
+5. Learn how to file patents, register copyrights, and publish research ethically. 
+ 
+8.1 Introduction to Intellectual Property Rights (IPR) 
+Intellectual Property Rights (IPR) protect innovations and creative works, ensuring rightful 
+ownership and preventing unauthorized use. Ethical guidelines ensure that research and 
+project work adhere to academic integrity and professional ethics. 
+ 
+8.2 Patents, Copyrights & Research Publications 
+8.2.1 Patents 
+A patent is a legal right granted for an invention that is novel, non-obvious, and industrially 
+applicable. 
+Eligibility Criteria: 
+ The invention must provide a unique technological solution. 
+ It must not be publicly disclosed before filing. 
+ It should have practical applications in industry. 
+Patent Filing Process: 
+1. Conduct a prior art search (Check for existing patents). 
+2. Prepare a patent specification (Includes claims, abstract, and technical details). 
+3. File the patent through IP India (For Indian patents) or WIPO/PCT (For international 
+patents). 
+--- page 92 ---
+ 
+ 
+ 
+ 
+4. Undergo examination and approval by patent authorities. 
+Types of Patents: 
+ Utility Patent: Protects new inventions. 
+ Design Patent: Protects the aesthetics of a product. 
+ Provisional Patent: Provides temporary protection before full patent filing. 
+📌 Example: If a student develops a novel AI model for medical diagnosis, they can file a 
+patent for the algorithm and methodology. 
+ 
+8.2.2 Copyrights 
+Copyright protects original literary, artistic, and software works. Unlike patents, copyright 
+does not protect ideas, only their expression. 
+Applicable to: 
+ Software source code. 
+ Research papers and technical reports. 
+ Artistic and multimedia content. 
+How to Register Copyright in India: 
+1. Submit an online application at the Copyright Office. 
+2. Provide details about the work, authors, and ownership. 
+3. Undergo examination and receive the copyright certificate. 
+📌 Example: If students develop a web application, they can copyright the UI design and 
+source code. 
+ 
+8.2.3 Research Publications 
+Students working on innovative research must publish their findings in reputed journals and 
+conferences. 
+Types of Research Publications: 
+ Conference Papers: Short research work presented at conferences (e.g., IEEE, 
+ACM). 
+ Journal Papers: Peer-reviewed, detailed research studies (SCI, Scopus indexed). 
+ Review Papers: Summarization of existing research with critical analysis. 
+--- page 93 ---
+ 
+ 
+ 
+ 
+Publication Process: 
+1. Identify a suitable journal/conference (IEEE, Elsevier, Springer, etc.). 
+2. Write the manuscript as per journal guidelines. 
+3. Submit the paper for peer review. 
+4. Incorporate reviewer feedback and resubmit if required. 
+5. Paper acceptance and publication. 
+📌 Example: If students develop a machine learning-based prediction model, they can 
+publish their findings in Springer’s AI Journal. 
+ 
+8.3 Plagiarism & Ethical Research Practices 
+8.3.1 Plagiarism & Its Consequences 
+Plagiarism refers to copying or misrepresenting someone else’s work without proper 
+attribution. Ethical research practices ensure academic integrity and originality. 
+Types of Plagiarism: 
+ Direct Plagiarism: Copying text verbatim without citation. 
+ Self-Plagiarism: Reusing one’s own previous work without disclosure. 
+ Paraphrasing Plagiarism: Modifying words but keeping the same idea without 
+citing the source. 
+ Mosaic Plagiarism: Combining multiple sources without proper attribution. 
+Detection & Penalty: 
+ Universities use tools like Turnitin, iThenticate, and Urkund to check plagiarism. 
+ Acceptable similarity percentage: <10-15% (varies by institution). 
+ High plagiarism can lead to paper rejection, academic suspension, or legal action. 
+📌 Solution: Always cite references properly using IEEE, APA, or Harvard citation styles. 
+ 
+8.3.2 Ethical Research Practices 
+Best Practices for Ethical Research: 
+ Ensure originality in project work. 
+ Acknowledge all contributors properly. 
+ Avoid data fabrication (creating fake results). 
+ Respect confidentiality in industry-based projects. 
+ Follow Open Science & FAIR Principles (Findable, Accessible, Interoperable, 
+Reusable). 
+--- page 94 ---
+ 
+ 
+ 
+ 
+📌 Example: If a student uses AI tools like ChatGPT for research, they must cross-verify the 
+information and provide proper citations. 
+ 
+8.4 Intellectual Property & Commercialization 
+8.4.1 Technology Transfer & Commercialization 
+ Licensing patents to industries for commercialization. 
+ Collaborating with research institutions and startups. 
+ Monetizing innovations through industrial partnerships. 
+📌 Example: If a student invents a smart IoT-based energy-saving device, they can 
+collaborate with a company for mass production and commercialization. 
+ 
+8.5 Case Studies & Real-World Applications 
+1. Case Study on Patent Filing:  Examining how Google patents its AI -driven search 
+algorithms. 
+2. Case Study on Copyright Violations:  The impact of software piracy on the IT 
+industry. 
+3. Case Study on Research Ethics:  A case where academic misconduct led to paper 
+retractions. 
+ 
+8.6 Key Takeaways 
+✔️ Patents, copyrights, and research papers are crucial for safeguarding innovations.  
+✔️ Plagiarism can lead to academic and legal consequences.  
+✔️ Ethical research ensures credibility and professional integrity.  
+✔️ Intellectual Property commercialization helps transform innovations into real -world 
+applications.  
+✔️ Students should actively publish and patent their work for academic and career growth. 
+ 
+ 
+--- page 95 ---
+ 
+ 
+ 
+ 
+CHAPTER 9: BEST PRACTICES  
+This chapter provides a framework for ensuring high-quality project execution, highlights 
+best practices, and presents successful case studies of student projects that led to research 
+publications, patents, and industry collaborations. 
+ 
+9.1 Best Practices for High-Quality Projects 
+To ensure a project meets industry and academic standards, students and faculty must adhere 
+to best practices at every stage: 
+1. Choosing a Relevant & Impactful Topic 
+✔️ Select projects that align with emerging technologies (AI, ML, IoT, Blockchain, 
+Cybersecurity). 
+✔️ Ensure the project has real-world applications and solves a problem. 
+✔️ Collaborate with faculty & industry experts for topic refinement. 
+📌 Example Topics: 
+✔️ AI-based Fake News Detection System 
+✔️ IoT-based Smart Agriculture System 
+✔️ Blockchain-Based Secure Voting System 
+✔️ Predictive Maintenance for Manufacturing Using ML 
+ 
+2. Setting Clear Objectives & Outcomes 
+✔️ Define SMART Goals (Specific, Measurable, Achievable, Relevant, Time-bound). 
+✔️ Identify project deliverables (Prototype, Research Paper, Patent, Product). 
+✔️ Set milestones for tracking progress. 
+📌 Example Outcomes: 
+✔️ Research Paper published in SCI/Scopus Journal 
+✔️ Patent filed for AI-powered Healthcare Chatbot 
+✔️ Prototype demonstration at Smart India Hackathon (SIH) 
+ 
+3. Following a Structured Project Execution Process 
+✔️ Phase 1: Ideation & Literature Review 
+ Identify existing solutions & gaps. 
+--- page 96 ---
+ 
+ 
+ 
+ 
+ Review at least 15-20 research papers. 
+✔️ Phase 2: Design & Development 
+ Create architecture diagrams, UML models, and system design. 
+ Follow best coding practices & maintain proper documentation. 
+✔️ Phase 3: Testing & Deployment 
+ Conduct unit testing, integration testing, and user testing. 
+ Deploy projects on GitHub, cloud platforms, or university servers. 
+ 
+4. Ensuring Strong Documentation & Report Writing 
+✔️ Follow standard report format with proper citations. 
+✔️ Use IEEE/ACM format for research-based projects. 
+✔️ Maintain a GitHub repository for version control. 
+📌 Example Structure of a High-Quality Project Report: 
+✔️ Abstract 
+✔️ Introduction & Problem Statement 
+✔️ Literature Review 
+✔️ Methodology (System Architecture, Algorithms, Flowcharts) 
+✔️ Implementation & Results 
+✔️ Conclusion & Future Work 
+ 
+5. Focusing on Presentation & Communication Skills 
+✔️ Prepare 3 key presentations (Synopsis, Mid-Term Progress, Final Review). 
+✔️ Use visual aids (Diagrams, Charts, Prototypes, Videos) for better engagement. 
+✔️ Conduct mock presentations before final evaluation. 
+ 
+9.2 Key Takeaways 
+✔️ Selecting the right problem statement increases project impact. 
+✔️ Structured execution & proper documentation lead to high-quality work. 
+✔️ Collaboration with industry & faculty Guides enhances project credibility. 
+✔️ Publishing research papers & filing patents adds academic and professional value. 
+ 
+--- page 97 ---
+ 
+ 
+ 
+ 
+ 
+CHAPTER 10: PROJECT EXECUTION AND 
+DOCUMENTATION 
+Proper project execution and documentation are crucial for ensuring systematic development, 
+evaluation, and completion of projects. This chapter outlines the structured workflow, key 
+phases, report formatting, and submission guidelines to maintain quality and consistency. 
+10.1 Project Phases 
+The project development process is divided into five key phases: 
+1. Ideation Phase (Problem Identification & Feasibility Study) 
+Objective: Define the problem, analyze feasibility, and finalize project scope. 
+ Conduct a literature survey to understand existing solutions. 
+ Identify real-world problems and formulate a problem statement. 
+ Discuss with the faculty supervisor to refine objectives. 
+ Perform a feasibility analysis (technical, financial, resource availability). 
+ Finalize the project title and expected outcomes (product, research paper, patent, etc.). 
+2. Planning Phase (Proposal & Roadmap Development) 
+Objective: Create a structured execution plan. 
+ Define project milestones and deliverables. 
+ Identify the technology stack, tools, and methodologies required. 
+ Assign roles and responsibilities among team members. 
+ Prepare the project proposal and submit it for review. 
+ Get approval from the Project Coordination and Evaluation Committee before 
+proceeding. 
+3. Development Phase (Implementation & Execution) 
+Objective: Build a working solution based on the planned architecture. 
+ Develop the system architecture and design. 
+ Start coding, prototyping, or hardware implementation. 
+ Use agile methodologies (weekly sprints, version control). 
+ Conduct internal testing to debug errors at an early stage. 
+ Maintain a progress report documenting challenges and solutions. 
+4. Testing Phase (Validation & Optimization) 
+Objective: Ensure project functionality, reliability, and performance. 
+--- page 98 ---
+ 
+ 
+ 
+ 
+ Perform unit testing, integration testing, and system testing. 
+ Validate the solution against expected outcomes. 
+ Optimize for efficiency, scalability, and security. 
+ Conduct user testing (if applicable) to gather feedback. 
+ Prepare a progress report summarizing test results and improvements. 
+5. Documentation Phase (Final Report & Presentation) 
+Objective: Prepare comprehensive documentation and finalize the project. 
+ Create a detailed project report including methodology, results, and future scope. 
+ Prepare for final presentations and demonstrations. 
+ Submit the final project report and supporting materials. 
+10.2 Mandatory Presentations 
+Each project team must deliver three key presentations throughout the project lifecycle. 
+These presentations help track progress, ensure alignment, and receive expert feedback. 
+Presentation Purpose Key Contents Evaluation Parameters 
+Synopsis 
+Presentation 
+(Initial Stage) 
+To present project idea, 
+objectives, and 
+feasibility 
+Problem statement, 
+objectives, literature 
+review, proposed 
+solution, timeline 
+Novelty, clarity, 
+feasibility, scope 
+Progress 
+Presentation (Mid-
+Term Review) 
+To update on project 
+development, 
+challenges, and 
+modifications 
+System design, 
+implementation 
+progress, testing results, 
+issues faced 
+Implementation status, 
+technical complexity, 
+problem-solving 
+approach 
+Final Review 
+Presentation 
+(Before 
+Submission) 
+To present the final 
+implementation and 
+outcomes 
+Working prototype 
+demo, results analysis, 
+research contributions, 
+impact 
+Functionality, 
+documentation quality, 
+future scope 
+Presentation Guidelines: 
+ PPT Length: Max 12-15 slides. 
+ Time Limit: 10-12 minutes (Q&A included). 
+ Professional formatting (clear headings, bullet points, figures). 
+ Demonstration of working prototype in final review. 
+10.3 Standard Project Documentation Format 
+A well-structured project report ensures clarity, consistency, and completeness. It should 
+include the following sections: 
+1. Cover Page & Title Page 
+✔️ Includes: 
+--- page 99 ---
+ 
+ 
+ 
+ 
+ Project Title 
+ Student Names & Roll Numbers 
+ Supervisor (Faculty Guide) Name 
+ Department & Institution Name 
+ University Logo 
+ Submission Date 
+ 
+2. Certificate Page 
+✔️ Official certification from the institution stating that the project is original. ✔️ Signature of 
+the project supervisor, coordinator, and HOD. 
+3. Declaration Page 
+✔️ A formal statement by the student(s) declaring the originality of the work and confirming 
+no plagiarism. 
+4. Acknowledgment 
+✔️ Recognition of contributions from faculty, guides, and organizations. 
+5. Abstract 
+✔️ Brief summary of the project in 200–250 words. ✔️ Covers: 
+ Problem Statement 
+ Objectives 
+ Methodology 
+ Key Findings 
+ Conclusion 
+6. Table of Contents, List of Figures & Tables 
+✔️ Auto-generated index for easy navigation. 
+7. Introduction 
+✔️ Background of the problem ✔️ Scope & Objectives ✔️ Methodology Overview 
+8. Literature Review 
+✔️ Review of existing solutions in research papers, patents, and projects. ✔️ Comparison of 
+various methodologies. 
+9. System Design & Methodology 
+--- page 100 ---
+ 
+ 
+ 
+ 
+✔️ System Architecture (Flowcharts, UML Diagrams) ✔️ Technology Stack (Software, 
+Hardware) ✔️ Algorithm Explanation 
+10. Implementation & Results 
+✔️ Code Snippets (If Applicable) ✔️ Screenshots of Working Model ✔️ Experimental Results 
+& Analysis 
+11. Conclusion & Future Scope 
+✔️ Summary of findings ✔️ Future enhancements (scalability, industry adoption) 
+12. References & Citations 
+✔️ Follow IEEE, APA, or Harvard format. ✔️ Example Citation: 
+ IEEE: J. Smith, “AI Chatbots in Education,” IEEE Transactions on AI, vol. 10, no. 2, 
+pp. 50-60, 2023. 
+ APA: Smith, J. (2023). AI Chatbots in Education. IEEE Transactions on AI, 10(2), 
+50-60. 
+13. Appendix (If Required) 
+✔️ Additional Data, Code, Surveys, User Manuals. 
+10.4 Formatting & Submission Guidelines 
+📌 Standard Formatting: 
+ Page Layout: A4 size, 1.5-line spacing 
+ Margins: 1-inch on all sides 
+ Font: Times New Roman, 12pt (main text), 14pt (headings) 
+ Alignment: Justified 
+ Page Numbering: Bottom-right corner 
+📌 File Submission: 
+ File Format: PDF & Word 
+ Soft Copy Submission: Via Google Drive / College LMS / Email 
+ Hard Copy Submission: Spiral bound 
+10.5 Key Takeaways 
+✔️ A structured execution plan ensures efficient project development. ✔️ Proper 
+documentation enhances credibility and ensures clarity. ✔️ Follow structured formatting for 
+--- page 101 ---
+ 
+ 
+ 
+ 
+professional presentation. ✔️ Use plagiarism checkers (Turnitin, Grammarly) before 
+submission. ✔️ Refer to standard citation formats for references.    
+  
+--- page 102 ---
+ 
+ 
+ 
+ 
+TITLE OF PROJECT REPORT  
+<Hard Binding cover page, Times New Roman, Font Size 20><1.5 line spacing> 
+ 
+A Project Report Submitted 
+In Partial Fulfillment of the Requirements 
+for Degree of Bachelor of Technology  
+ 
+in 
+COMPUTER SCIENCE AND ENGINEERING 
+ 
+by 
+ 
+NAME OF STUDENT (Roll No.XXXXXX) 
+NAME OF STUDENT (Roll No.XXXXXX) 
+NAME OF STUDENT (Roll No.XXXXXX) 
+NAME OF STUDENT (Roll No.XXXXXX) 
+< Times New Roman, Font Size 14> 
+ 
+ 
+ 
+Under the Supervision of  
+Prof. (Dr.) NAME OF SUPERVISOR 
+Designation, Department, NIET 
+ 
+ 
+ 
+ 
+ 
+Department of Computer Science and Engineering 
+School of Computer Science & Information Technology  
+NOIDA INSTITUTE OF ENGINEERING AND TECHNOLOGY, 
+GREATER NOIDA 
+(An Autonomous Institute) 
+Affiliated to 
+DR. A.P.J. ABDUL KALAM TECHNICAL UNIVERSITY, LUCKNOW 
+                                                  June, 2025                                                                                   
+ 
+ 
+
+--- page 103 ---
+ 
+i 
+ 
+ 
+  DECLARATION 
+<Times New Roman, font size 14> 
+ 
+We hereby declare that the work presented in this report entitled “PROJECT REPORT 
+TITLE”, was carried out by us at Department of Computer Science & Engineering, Noida 
+Institute of Engineering and Technology  (an Autonomous Institute) affiliated to Dr. A.P.J. 
+Abdul Kalam Technical University, Lucknow. We have not submitted the matter embodied in 
+this report for the award of any other degree or diploma of any other University or Institute. 
+We have given due credit to the original authors/sources for all the words, ideas, diagrams, 
+graphics, computer programs, experiments, results, that are not m y original contribution. We 
+have used quotation marks to identify verbatim sentences and given credit to the original 
+authors/sources. 
+ We affirm that no portion of our work is plagiarized, and the experiments and results reported 
+in the report are not manipulated. In the event of a complaint of plagiarism and the manipulation 
+of the experiments and results, we shall be fully responsible and answerable. 
+ 
+ 
+Name                 :   
+Roll Number     :  
+(Candidate Signature) 
+ Name                 :   
+Roll Number     :  
+(Candidate Signature)  
+Name                 :   
+Roll Number     :  
+(Candidate Signature)  
+Name                 :   
+Roll Number     :  
+  (Candidate Signature) 
+ 
+ 
+ 
+ 
+--- page 104 ---
+ 
+ 
+ 
+ 
+CERTIFICATE  
+ 
+Certified that Name of student_1 (Roll No_1: xxxxxxxxxxxxx), Name of student_2(Roll 
+No_2: xxxxxxxxxxxxx),  Name of student_3 (Roll No_3: xxxxxxxxxxxxx), Name of 
+student_3(Roll No_3: xxxxxxxxxxxxx)  have carried out the research work presented in this 
+Project Report entitled “Title of Project Report” for the award of Bachelor of Technology, 
+Computer Science & Engineering from Dr. APJ Abdul Kalam Technical University, 
+Lucknow under our supervision. The Project Report embodies results of original work, and 
+studies are carried out  by the students herself/himself. T he contents of the Project Report do 
+not form the basis for the award of any other degree to the candidate or to anybody else from 
+this or any other University/Institution.  
+ 
+ 
+Signature 
+ 
+(Name of Supervisor) 
+ 
+(Designation) 
+CSE 
+NIET Greater Noida 
+ 
+Date:  
+ 
+ 
+                Signature  
+ 
+  (Name of HOD) 
+ 
+(Designation) 
+                 CSE 
+            NIET Greater Noida 
+ 
+                              
+ 
+ 
+ 
+ 
+ 
+ 
+--- page 105 ---
+ 
+ 
+ 
+ 
+ACKNOWLEDGEMENTS  
+<Times New Roman, font size 14> 
+ 
+We would like to express my gratitude towards Guide name for their guidance and constant 
+supervision as well as for providing necessary information regarding the project & also for 
+their support in completing the project. 
+Our thanks and appreciations to respected HOD , Dy. HOD, for their motivation and support 
+throughout. 
+We would like to express our gratitude and indebtedness to my supervisors Guide 
+name, Designation, Dept., Institute for their valuable guidance, encouragement, continuous 
+inspiration, and valuable suggestions throughout our project work. We are heavily indebted to 
+him/her for imparting his/her priceless and meticulous supervision at each phase of project 
+work whenever needed. He/She inspired us in innumerable ways to accomplishing this project 
+work. Thanks is due to him/her not only for the acad emic guidance but also for  the moral 
+support, consistent kindness and never-ending encouragement given by him/her. 
+             We also express our thanks to all the faculty and staff members of  Department of 
+Computer Science & Engineering for their contin uous encouragement . Our  thanks and 
+appreciations to respected HOD , CSE, Dr. K umud Saxena for her motivation and support 
+throughout. 
+             We are privileged to fulfill our parents’ ambition and greatly indebted to them  for 
+providing us moral support and good wishes in the completion of this project work. Finally, 
+we wish to express our gratitude to all those who have directly or indirectly assisted us & whose 
+help and cooperation made this research work accomplished. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+--- page 106 ---
+ 
+ 
+ 
+ 
+ABSTRACT 
+<Times New Roman, font size 14> 
+ 
+ 
+<It should be typed single line spacing, in Times New Roman with font size 12 .>   
+ 
+  
+--- page 107 ---
+ 
+ 
+ 
+ 
+ 
+TABLE OF CONTENTS 
+                                                                                                                Page No. 
+Declaration                                                                                                    i  
+Certificate                                                                                                       ii 
+Acknowledgements                                                                                        iii                                                                  
+Abstract                                                                                                          iv  
+List of Tables                                                                                                vii  
+List of Figures                                                                                               viii 
+List of Abbreviations                               ix                                                                            
+CHAPTER 1: INTRODUCTION                           1-25 
+1.1 BACKGROUND                       1 
+      1.1.1                                                       4 
+      1.1.2           9 
+       1.1.2.1          
+      1.1.2.2             
+      1.1.2.3           
+ 
+1.2 IDENTIFIED ISSUES/RESEARCH GAPS    15 
+1.3 OBJECTIVE AND SCOPE           
+1.4 PROJECT REPORT ORGANIZATION      
+   
+……………… 
+CHAPTER 2: LITERATURE REVIEW                   26-40 
+2.1                                
+2.2            
+      2.2.1           
+2.3            
+ ………………………………….…… 
+CHAPTER 3: REQUIREMENTS AND ANALYSIS 
+ 3.1 Requirements Specification 
+ 3.2 Planning and Scheduling 
+ 3.3 Software and Hardware Requirements 
+ 3.4 Preliminary Product Description 
+--- page 108 ---
+ 
+ 
+ 
+ 
+ 
+CHAPTER 4: PROPOSED METHODOLOGY               41-70 
+           
+ ………………………………….…… 
+CHAPTER 5: RESULTS                           71- 80 
+CHAPTER 6: CONCLUSION AND FUTURE WORK               81-82  
+REFERENCES         120 
+APPENDICES         122 
+PUBLICATIONS                                    123 
+PLAGIARISM REPORT        124 
+CURRICULUM VITAE                   125 
+ 
+ 
+  
+--- page 109 ---
+ 
+ 
+ 
+ 
+LIST OF TABLES 
+ 
+Table No. Table Caption Page No 
+4.1 Output for Tokenization 72 
+5.1 Dataset 48 
+5.2 Comparison of accuracy of DL-based 
+Method with NLP techniques and Used 
+Methods 
+58 
+  
+--- page 110 ---
+ 
+ 
+ 
+ 
+LIST OF FIGURES 
+ 
+Fig No Caption Page No 
+1.1 NLP 13 
+4.1 Block Diagram 58 
+4.2 Text Normalization 60 
+4.3 Example of Lemmatization 61 
+4.4 Example for Word Embedding 63 
+4.5 Recurrent Neural Network 64 
+5.1 Label Values 69 
+5.2 Applying stopwords 69 
+5.3 EDA 70 
+5.4 Applying Multilabel Binarizer 70 
+5.5 Final corpus before training 71 
+5.6 Generating word cloud 71 
+5.7 Count vectorizer 72 
+ 
+  
+--- page 111 ---
+ 
+ 
+ 
+ 
+LIST OF ABBREVIATIONS 
+ 
+Abbreviation Full Form 
+DL Deep learning 
+LDA Latent Dirichlet allocation 
+LSTM Long short-term memory 
+GRU Gated Recurrent Unit 
+NLP Natural language processing 
+TF-IDF Term Frequency-Inverse Document Frequency 
+GloVe Global Vectors 
+CURB Scalable Online Algorithm 
+EANN Event Adversarial Neural Network 
+BiLSTM Bidirectional LSTM 
+CNN Convolutional neural network 
+MLP Multilayer perceptron 
+API Application programming interface 
+  
+NB Naive Bayes 
+CNN Convolution neural network 
+NER Named Entity Recognition 
+KNN K-Nearest Neighbours 
+  
+  
+--- page 112 ---
+ 
+ 
+ 
+ 
+CHAPTER 1 
+<Font size 20> 
+ 
+INTRODUCTION: 
+<Times New Roman, Font size 12> 
+ 
+ 
+1.3 OBJECTIVES: 
+ Write text here…………. 
+< Times New Roman, Font size 12> 
+  
+--- page 113 ---
+ 
+ 
+ 
+ 
+REFERENCES  
+<Times New Roman, Font size 12, IEEE Referencing Style> 
+ 
+ [S.No.] Author’s name. Author’s Surname, “Title of article”, Journal Title, Volume number, 
+issue number, page numbers, Year. Available Online: URL 
+ 
+ [1] Robles,T, Alcaria,R., de.Andrés, D.M., de.la.Cruz, M.N., Calero, R..,Iglesias,S., & Lopez, .M, 
+“An IoT based reference architecture for smart water management processes”,  J. Wirel. Mob. 
+Networks Ubiquitous Comput. Dependable Appl, 6(1), 4-23. (2015). 
+[2] Lee,.S.W., Sarp,.S., Jeon, .D.J., & .Kim, .J.H.. “Smart water grid: the future water management 
+platform”. Desalination and Water Treatment, 55(2), 339-346, (2015). 
+--- page 114 ---
+ 
+ 
+ 
+ 
+     APPENDICES 
+<Times New Roman, Font size 12> 
+(Appendix may include Raw datasets used, Computer Programs, Fundamental Theorems, 
+Charts, Graphs, Audio Video File Links, Any Probability Distribution used, Log Table 
+Used, etc.) 
+ 
+  
+--- page 115 ---
+ 
+ 
+ 
+ 
+PUBLICATIONS 
+<Please paste the actual online published paper showing conference / journal 
+name and year of publication as appearing on the conference/ journal website> 
+  
+--- page 116 ---
+ 
+ 
+ 
+ 
+PLAGIARISM REPORT 
+(1st page only mentioning the plagiarism (%) level) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+--- page 117 ---
+ 
+ 
+ 
+ 
+CURRICULUM VITAE  
+<Please write one page latest CV of the student> 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+--- page 118 ---
+ 
+ 
+ 
+ 
+ 
+11. Annexures 
+Annexure 1: Project Title and Supervisor Proposal Form: Proposal for project title, 
+domain, group members, objectives, outcomes, and supervisor details. 
+Annexure 2: Project Progress Report Card: Tracks student's progress, supervisor's 
+remarks, and project coordinator's final remarks. 
+Annexure 3: Project Progress Evaluation Report Format: Evaluates project progress 
+based on PPT, supervisor's recommendations, and Committee review. 
+Annexure 4: Project Submission Form: Checklist for project submission with 
+supervisor's recommendation and Committee remarks. 
+Annexure 5: Supervisor Project Evaluation Summary Sheet: Supervisor's summary of 
+the project, student details, and program outcomes mapping. 
+Annexure 6: Synopsis Attendance Sheet: Attendance record for synopsis presentations. 
+Annexure 7: Synopsis Evaluation Sheet: Evaluation of synopsis presentations with 
+grading and remarks. 
+Annexure 8: Synopsis Presentation Remarks: Remarks on synopsis presentations, 
+including approved project titles and supervisors. 
+ 
+ 
+ 
+ 
